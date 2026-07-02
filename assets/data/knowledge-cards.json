@@ -1,0 +1,11 @@
+{
+  "cards": [
+    {
+      "key": "intro-capoeira",
+      "chapterKey": "intro-capoeira",
+      "completionKey": "intro-capoeira",
+      "actionLabel": "标记为已读完",
+      "doneLabel": "已读完"
+    }
+  ]
+}

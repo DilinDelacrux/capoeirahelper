@@ -1,0 +1,12 @@
+{
+  "name": "Roda Lab - Capoeira Study",
+  "short_name": "Roda Lab",
+  "description": "面向中文学习者的卡波耶拉知识学习与练习辅助网站",
+  "start_url": "./#home",
+  "display": "standalone",
+  "background_color": "#f3f0e7",
+  "theme_color": "#12372a",
+  "icons": [
+    {"src":"./icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}

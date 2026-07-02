@@ -1,0 +1,578 @@
+[
+  {
+    "id":"quem-vem-la","title":"Quem Vem Lá? Sou Eu","sourceTitle":"QUEM VEM LÁ? SOU EU","type":"Corrido","level":"入门",
+    "description":"短句问答结构，适合练习听清领唱与回应。","defaultToque":"song-angola-simple","defaultBpm":60,
+    "audioUrl":"https://www.youtube.com/watch?v=jGcYqbbecz0#t=165","sourceUrl":"https://app.notion.com/p/3852d139bf93812987abd27c9581b504",
+    "lines":[
+      {"role":"lead","pt":"Quem vem lá? Sou eu, quem vem lá? Sou eu\nBerimbau bateu, capoeira sou eu","en":"Who is there? It’s me.\nThe berimbau sounded; I am capoeira.","zh":"谁在那里？是我。\n比林巴琴响起；我就是卡波耶拉。"},
+      {"role":"response","pt":"Quem vem lá? Sou eu, quem vem lá? Sou eu\nBerimbau bateu, capoeira sou eu","en":"Who is there? It’s me.\nThe berimbau sounded; I am capoeira.","zh":"谁在那里？是我。\n比林巴琴响起；我就是卡波耶拉。"},
+      {"role":"lead","kind":"section","pt":"Alternative verse to Suassuna’s:","en":"Alternative verse:","zh":"替代段落："},
+      {"role":"lead","pt":"Eu venho de longue, venho da Bahia\nJogue Capoeira, capoeira sou eu","en":"I come from far away, from Bahia.\nPlay capoeira; I am capoeira.","zh":"我从远方而来，来自巴伊亚。\n来玩卡波耶拉；我就是卡波耶拉。"},
+      {"role":"response","pt":"Quem vem lá? Sou eu, quem vem lá? Sou eu\nBerimbau bateu, capoeira sou eu","en":"Who is there? It’s me.\nThe berimbau sounded; I am capoeira.","zh":"谁在那里？是我。\n比林巴琴响起；我就是卡波耶拉。"},
+      {"role":"lead","pt":"Mais sou eu, sou eu","en":"But it is me, it is me.","zh":"就是我，是我。"},
+      {"role":"response","pt":"Quem vem lá","en":"Who is there?","zh":"谁在那里？"},
+      {"role":"lead","pt":"Sou eu Brevenuto","en":"It is me, Brevenuto.","zh":"是我，Brevenuto。"},
+      {"role":"response","pt":"Quem vem lá","en":"Who is there?","zh":"谁在那里？"},
+      {"role":"lead","pt":"Montado a cavalo","en":"Riding a horse.","zh":"骑在马背上。"},
+      {"role":"response","pt":"Quem vem lá","en":"Who is there?","zh":"谁在那里？"},
+      {"role":"lead","pt":"Fumando charuto","en":"Smoking a cigar.","zh":"抽着雪茄。"},
+      {"role":"response","pt":"Quem vem lá","en":"Who is there?","zh":"谁在那里？"},
+      {"role":"lead","kind":"section","pt":"Angola variation:","en":"Angola variation:","zh":"Angola 变体："},
+      {"role":"lead","pt":"Quem vem lá? Sou eu, quem vem lá? Sou eu\nBerimbau bateu, Angoleira sou eu","en":"Who is there? It’s me.\nThe berimbau sounded; I am an angoleira.","zh":"谁在那里？是我。\n比林巴琴响起；我是 Angoleira。"}
+    ],"note":"不同团体可能使用不同歌词或重复方式，请以教师与团体传统为准。"
+  },
+  {
+    "id":"marinheiro-so","title":"Marinheiro Só","sourceTitle":"MARINHEIRO SÓ","type":"Corrido","level":"短篇",
+    "description":"经典水手主题问答歌，练习稳定重复回应。","defaultToque":"song-angola-simple","defaultBpm":60,
+    "audioUrl":"https://www.youtube.com/watch?v=etjYVYmJy9Y","sourceUrl":"https://app.notion.com/p/3852d139bf93812a8185e9e450d16e2e",
+    "lines":[
+      {"role":"lead","pt":"Eu não sou daqui","en":"I’m not from here.","zh":"我不来自这里。"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","pt":"Eu não tenho amor","en":"I have no love.","zh":"我没有爱人。"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","pt":"Eu sou da Bahia","en":"I’m from Bahia.","zh":"我来自巴伊亚。"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","pt":"De São Salvador","en":"From São Salvador.","zh":"来自萨尔瓦多。"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","kind":"section","pt":"↻ Repetir este bloco uma vez — voltar a “Eu não sou daqui”","en":"Repeat this four-exchange block once, returning to “Eu não sou daqui”.","zh":"本组四个来回重复一遍，回到“Eu não sou daqui”。"},
+      {"role":"lead","pt":"Ô marinheiro, marinheiro","en":"Oh sailor, sailor.","zh":"哦，水手，水手。"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","pt":"Quem te ensinou a nadar?","en":"Who taught you to swim?","zh":"是谁教会你游泳？"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","pt":"Ou foi o tombo do navio?","en":"Was it the rocking of the ship?","zh":"是船的颠簸吗？"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","pt":"Ou foi o balanço do mar?","en":"Or was it the sway of the sea?","zh":"还是海浪的摇摆？"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","kind":"section","pt":"↻ Repetir este bloco uma vez — voltar a “Ô marinheiro, marinheiro”","en":"Repeat this four-exchange block once, returning to “Ô marinheiro, marinheiro”.","zh":"本组四个来回重复一遍，回到“Ô marinheiro, marinheiro”。"},
+      {"role":"lead","pt":"Lá vem, lá vem","en":"There he comes, there he comes.","zh":"他来了，他来了。"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","pt":"Ele vem faceiro","en":"He comes confidently.","zh":"他神气地走来。"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","pt":"Todo de branco","en":"Dressed all in white.","zh":"全身穿着白色。"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","pt":"Com seu bonezinho","en":"With his little cap.","zh":"戴着他的小帽子。"},
+      {"role":"response","pt":"Marinheiro só","en":"I’m only a sailor.","zh":"我只是一个水手。"},
+      {"role":"lead","kind":"section","pt":"↻ Repetir este bloco uma vez — voltar a “Lá vem, lá vem”","en":"Repeat this four-exchange block once, returning to “Lá vem, lá vem”.","zh":"本组四个来回重复一遍，回到“Lá vem, lá vem”。"}
+    ],"note":"演唱顺序按领唱与回应逐句排列；每四个来回为一组，每组重复一遍。"
+  },
+  {
+    "id":"sabia-cantou","title":"Sábia Cantou","sourceTitle":"SÁBIA CANTOU","type":"Corrido","level":"进阶",
+    "description":"以画眉鸟歌唱为意象，回应段较长。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://www.youtube.com/watch?v=XZp3C-BNJZM","sourceUrl":"https://app.notion.com/p/3852d139bf9381529abcd42e493988ef",
+    "lines":[
+      {"role":"lead","pt":"Sábia cantou no pé da laranjeira (x2)","en":"The thrush sang by the orange tree (x2)","zh":"画眉鸟在橙树旁歌唱"},
+      {"role":"lead","pt":"Vou tocar meu berimbau e vou jogar capoeira","en":"I'll play my berimbau and play capoeira","zh":"我要弹起比林巴并玩卡波耶拉"},
+      {"role":"lead","pt":"Vou tocar meu berimbau e vou jogar capoeira, sabia~","en":"I'll play my berimbau and play capoeira, thrush~","zh":"我要弹起比林巴并玩卡波耶拉，画眉~"},
+      {"role":"response","pt":"Sábia cantou no pé da laranjeira (x2)","en":"The thrush sang by the orange tree (x2)","zh":"画眉鸟在橙树旁歌唱"},
+      {"role":"response","pt":"Vou tocar meu berimbau e vou jogar capoeira (x2)","en":"I'll play my berimbau and play capoeira (x2)","zh":"我要弹起比林巴并玩卡波耶拉"},
+      {"role":"lead","pt":"Ela cantou ao som de uma viola (x2)","en":"She sang to the sound of a viola (x2)","zh":"她在 viola 声中歌唱"},
+      {"role":"lead","pt":"Vou fazer jogo de dentro, vou fazer jogo de fora","en":"I'll play the inside game, I'll play the outside game","zh":"我要玩对内游戏，也要玩对外游戏"},
+      {"role":"lead","pt":"Vou fazer jogo de dentro, vou fazer jogo de fora, sabia","en":"I'll play the inside game, I'll play the outside game, thrush","zh":"我要玩对内游戏，也要玩对外游戏，画眉"},
+      {"role":"response","pt":"Sábia cantou no pé da laranjeira (x2)","en":"The thrush sang by the orange tree (x2)","zh":"画眉鸟在橙树旁歌唱"},
+      {"role":"response","pt":"Vou tocar meu berimbau e vou jogar capoeira (x2)","en":"I'll play my berimbau and play capoeira (x2)","zh":"我要弹起比林巴并玩卡波耶拉"},
+      {"role":"lead","pt":"Ela cantou ao som do berimbau (x2)","en":"She sang to the sound of the berimbau (x2)","zh":"她在比林巴声中歌唱"},
+      {"role":"lead","pt":"Vou fazer jogo de angola e tambem regional","en":"I'll play the Angola game and also Regional","zh":"我要玩 Angola 也要玩 Regional"},
+      {"role":"lead","pt":"Vou fazer jogo de angola e tambem regional, sabia~","en":"I'll play the Angola game and also Regional, thrush~","zh":"我要玩 Angola 也要玩 Regional，画眉~"},
+      {"role":"response","pt":"Sábia cantou no pé da laranjeira (x2)","en":"The thrush sang by the orange tree (x2)","zh":"画眉鸟在橙树旁歌唱"},
+      {"role":"response","pt":"Vou tocar meu berimbau e vou jogar capoeira (x2)","en":"I'll play my berimbau and play capoeira (x2)","zh":"我要弹起比林巴并玩卡波耶拉"},
+      {"role":"lead","pt":"Sábia cantou, bonito de se ver (x2)","en":"The thrush sang, beautiful to see (x2)","zh":"画眉鸟歌唱，美不胜收"},
+      {"role":"lead","pt":"Vou jogar a capoeira e bater maculêlê (x2)","en":"I'll play capoeira and beat maculelê (x2)","zh":"我要玩卡波耶拉并打 Maculelê"},
+      {"role":"response","pt":"Sábia cantou no pé da laranjeira (x2)","en":"The thrush sang by the orange tree (x2)","zh":"画眉鸟在橙树旁歌唱"},
+      {"role":"response","pt":"Vou tocar meu berimbau e vou jogar capoeira (x2)","en":"I'll play my berimbau and play capoeira (x2)","zh":"我要弹起比林巴并玩卡波耶拉"}
+    ],"note":"先练熟固定回应，再逐步加入不同领唱段。"
+  },
+  {
+    "id":"canarinho-da-alemanha","title":"Canarinho da Alemanha","sourceTitle":"CANARINHO DE ALEMANHA","type":"Corrido","level":"短篇",
+    "description":"经典的问答式 corrido，每段领唱后合唱重复标题句。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://youtu.be/fmDFC7S0z4U","sourceUrl":"https://app.notion.com/p/CANARINHO-DA-ALEMANHA-3852d139bf938114a18cf87e37227869",
+    "lines":[
+      {"role":"lead","pt":"Canarinho da Alemanha quem matou meu curió\nNa roda da capoeira quero ver quem é o melhor","en":"Little canary from Germany, who killed my curió?\nIn the capoeira circle I want to see who is the best","zh":"德国小金丝雀，谁杀了我的 curió？\n在卡波耶拉圈里，我想看谁是最棒的"},
+      {"role":"response","pt":"Canarinho da Alemanha quem matou meu curió","en":"Little canary from Germany, who killed my curió?","zh":"德国小金丝雀，谁杀了我的 curió？"},
+      {"role":"lead","pt":"Eu jogo capoeira màs meu mestre é o maior","en":"I play capoeira but my master is the greatest","zh":"我玩卡波耶拉，但我的老师是最伟大的"},
+      {"role":"response","pt":"Canarinho da Alemanha quem matou meu curió","en":"Little canary from Germany, who killed my curió?","zh":"德国小金丝雀，谁杀了我的 curió？"},
+      {"role":"lead","pt":"Eu jogo capoeira de Bahia à Maceio","en":"I play capoeira from Bahia to Maceió","zh":"我从巴伊亚玩到马塞约"},
+      {"role":"response","pt":"Canarinho da Alemanha quem matou meu curió","en":"Little canary from Germany, who killed my curió?","zh":"德国小金丝雀，谁杀了我的 curió？"}
+    ]
+  },
+  {
+    "id":"a-manteiga-derramou","title":"A Manteiga Derramou","sourceTitle":"VOU DIZER A MEU SENHOR","type":"Corrido","level":"短篇",
+    "description":"截图俗称；正式标题取自第一句 Vou Dizer a Meu Senhor。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://www.youtube.com/watch?v=usf5TCDTMU4","sourceUrl":"https://app.notion.com/p/3852d139bf938149ab5bde4211c36cde",
+    "lines":[
+      {"role":"lead","pt":"Vou dizer a meu senhor,\nque a manteiga derramou","en":"I'll tell my master\nthat the butter has spilled.","zh":"我要告诉主人\n黄油洒了。"},
+      {"role":"lead","pt":"A manteiga é do patrão,\ncaiu n'agua e se molhou","en":"The butter is the boss's,\nit fell in the water and got wet.","zh":"黄油是老板的，\n掉进水里湿透了。"},
+      {"role":"response","pt":"Vou dizer a meu senhor,\nque a manteiga derramou","en":"I'll tell my master\nthat the butter has spilled.","zh":"我要告诉主人\n黄油洒了。"},
+      {"role":"lead","pt":"A manteiga derramou,\nmais é para filha de ioiô","en":"The butter spilled,\nbut it's for the master's daughter.","zh":"黄油洒了，\n但这是给老爷女儿的。"},
+      {"role":"response","pt":"Vou dizer a meu senhor,\nque a manteiga derramou","en":"I'll tell my master\nthat the butter has spilled.","zh":"我要告诉主人\n黄油洒了。"},
+      {"role":"lead","pt":"A manteiga não é minha,\na manteiga é de ioiô","en":"The butter isn't mine,\nthe butter is the master's.","zh":"黄油不是我的，\n黄油是老爷的。"},
+      {"role":"response","pt":"Vou dizer a meu senhor,\nque a manteiga derramou","en":"I'll tell my master\nthat the butter has spilled.","zh":"我要告诉主人\n黄油洒了。"},
+      {"role":"lead","pt":"A manteiga é do patrão,\ncaiu no chão e derramou","en":"The butter is the boss's,\nit fell on the floor and spilled.","zh":"黄油是老板的，\n掉地上洒了。"},
+      {"role":"response","pt":"Vou dizer a meu senhor,\nque a manteiga derramou","en":"I'll tell my master\nthat the butter has spilled.","zh":"我要告诉主人\n黄油洒了。"},
+      {"role":"lead","pt":"A manteiga derramou,\nmais é para filha de ioiô","en":"The butter spilled,\nbut it's for the master's daughter.","zh":"黄油洒了，\n但这是给老爷女儿的。"},
+      {"role":"response","pt":"Vou dizer a meu senhor,\nque a manteiga derramou","en":"I'll tell my master\nthat the butter has spilled.","zh":"我要告诉主人\n黄油洒了。"},
+      {"role":"lead","pt":"A manteiga não é minha,\na manteiga é do senhor","en":"The butter isn't mine,\nthe butter is the lord's.","zh":"黄油不是我的，\n黄油是老爷的。"},
+      {"role":"response","pt":"Vou dizer a meu senhor,\nque a manteiga derramou","en":"I'll tell my master\nthat the butter has spilled.","zh":"我要告诉主人\n黄油洒了。"},
+      {"role":"lead","pt":"A manteiga é do patrão,\ncaiu n'agua e se molhou","en":"The butter is the boss's,\nit fell in the water and got wet.","zh":"黄油是老板的，\n掉进水里湿透了。"},
+      {"role":"response","pt":"Vou dizer a meu senhor,\nque a manteiga derramou","en":"I'll tell my master\nthat the butter has spilled.","zh":"我要告诉主人\n黄油洒了。"}
+    ],"note":"搜索正式标题也可找到本曲。"
+  },
+  {
+    "id":"mandei-caia-meu-sobrado","title":"Mandei Caiá Meu Sobrado","sourceTitle":"LENDA VIVA (MANDEI CAIÁ MEU SOBRADO)","type":"Lenda","level":"进阶",
+    "description":"关于 Besouro 的叙事歌曲，歌词较长。","defaultToque":"song-angola-simple","defaultBpm":60,
+    "audioUrl":"","sourceUrl":"https://app.notion.com/p/3852d139bf938149a01dc98ca51bd549",
+    "lines":[
+      {"role":"lead","pt":"Mandei caiá meu sobrado\nMandei, mandei, mandei\nMandei caiá de amarelo\nCaiei, caiei, caiei","en":"I ordered my house plastered\nI ordered, ordered, ordered\nI ordered it plastered yellow\nI plastered, plastered, plastered","zh":"我让人粉刷我的房子\n我吩咐了，吩咐了\n我让人刷成黄色\n我刷了，刷了"},
+      {"role":"response","pt":"Mandei caiá meu sobrado\nMandei, mandei, mandei\nMandei caiá de amarelo\nCaiei, caiei, caiei","en":"I ordered my house plastered\nI ordered, ordered, ordered\nI ordered it plastered yellow\nI plastered, plastered, plastered","zh":"我让人粉刷我的房子\n我吩咐了，吩咐了\n我让人刷成黄色\n我刷了，刷了"},
+      {"role":"lead","pt":"Amarelo que lembra dourado\nDourado, que é meu berimbau\nDourado, de cordão de ouro\nBesouro, Besouro, Besouro","en":"Yellow that reminds of golden\nGolden, that is my berimbau\nGolden, with a gold cord\nBesouro, Besouro, Besouro","zh":"黄色让人想起金色\n金色，那是我的比林巴\n金色，配着金绳\nBesouro，Besouro，Besouro"},
+      {"role":"response","pt":"Mandei caiá meu sobrado\nMandei, mandei, mandei\nMandei caiá de amarelo\nCaiei, caiei, caiei","en":"I ordered my house plastered\nI ordered, ordered, ordered\nI ordered it plastered yellow\nI plastered, plastered, plastered","zh":"我让人粉刷我的房子\n我吩咐了，吩咐了\n我让人刷成黄色\n我刷了，刷了"},
+      {"role":"lead","pt":"Pra quem nunca ouviu falar\nPra aqueles que dizem que é lenda!\nPois saibam que Besouro preto\nViveu, viveu e morreu!","en":"For those who have never heard\nFor those who say it's a legend!\nKnow that Besouro preto\nLived, lived and died!","zh":"对于那些从未听过的人\n对于那些说这只是传说的人！\n要知道 Besouro preto\n活了，活了，然后死了！"},
+      {"role":"response","pt":"Mandei caiá meu sobrado\nMandei, mandei, mandei\nMandei caiá de amarelo\nCaiei, caiei, caiei","en":"I ordered my house plastered\nI ordered, ordered, ordered\nI ordered it plastered yellow\nI plastered, plastered, plastered","zh":"我让人粉刷我的房子\n我吩咐了，吩咐了\n我让人刷成黄色\n我刷了，刷了"},
+      {"role":"lead","pt":"Pras bandas de Maracangalha,\nSem temer a inimigo nenhum\nNão valeu, seu corpo fechado\nPra faca de aticum!","en":"To the lands of Maracangalha,\nFearing no enemy\nHis closed body was no match\nFor the aticum knife!","zh":"在 Maracangalha 一带\n不惧怕任何敌人\n他的金刚不坏之身\n终究敌不过 aticum 刀！"},
+      {"role":"response","pt":"Mandei caiá meu sobrado\nMandei, mandei, mandei\nMandei caiá de amarelo\nCaiei, caiei, caiei","en":"I ordered my house plastered\nI ordered, ordered, ordered\nI ordered it plastered yellow\nI plastered, plastered, plastered","zh":"我让人粉刷我的房子\n我吩咐了，吩咐了\n我让人刷成黄色\n我刷了，刷了"},
+      {"role":"lead","pt":"Mas mesmo depois de morto\nEntre uma e outra cantiga\nBesouro vai sempre viver\nEnquanto existir mandinga!","en":"But even after death\nBetween one song and another\nBesouro will always live\nAs long as mandinga exists!","zh":"但即使在死后\n在一首又一首歌谣之间\nBesouro 将永远活着\n只要 mandinga 还存在！"},
+      {"role":"response","pt":"Mandei caiá meu sobrado\nMandei, mandei, mandei\nMandei caiá de amarelo\nCaiei, caiei, caiei","en":"I ordered my house plastered\nI ordered, ordered, ordered\nI ordered it plastered yellow\nI plastered, plastered, plastered","zh":"我让人粉刷我的房子\n我吩咐了，吩咐了\n我让人刷成黄色\n我刷了，刷了"}
+    ],"note":"Notion 资料中暂无音频链接。"
+  },
+  {
+    "id":"adeus-povo-bom","title":"Adeus Povo Bom, Adeus","sourceTitle":"Ê POVO DAQUI","type":"Despedida","level":"短篇",
+    "description":"告别性质的短歌，适合练习整段齐唱。","defaultToque":"song-angola-simple","defaultBpm":60,
+    "audioUrl":"https://lalaue.com/capoeira-music/adeus-povo-bom-adeus/","sourceUrl":"https://app.notion.com/p/3852d139bf9381d09492dd8d4fb91489",
+    "lines":[
+      {"role":"lead","pt":"Adeus povo bom adeus\nAdeus eu já vou me embora\nPelas ondas do mar eu vim\nPelas ondas do mar eu vou me embora","en":"Goodbye good people goodbye\nGoodbye I'm leaving now\nBy the waves of the sea I came\nBy the waves of the sea I'm leaving","zh":"再见善良的人们再见\n再见我要走了\n我随海浪而来\n我随海浪而去"},
+      {"role":"response","pt":"Adeus povo bom adeus\nAdeus eu já vou me embora\nPelas ondas do mar eu vim\nPelas ondas do mar eu vou me embora","en":"Goodbye good people goodbye\nGoodbye I'm leaving now\nBy the waves of the sea I came\nBy the waves of the sea I'm leaving","zh":"再见善良的人们再见\n再见我要走了\n我随海浪而来\n我随海浪而去"}
+    ],"note":"告别曲，主唱和合唱相同。"
+  },
+  {
+    "id":"samba-le-le","title":"Samba Lê Lê","sourceTitle":"SAMBA LÊ LÊ","type":"Corrido","level":"短篇",
+    "description":"节奏鲜明的长回应歌曲。","defaultToque":"song-angola-simple","defaultBpm":70,
+    "audioUrl":"https://www.youtube.com/watch?v=jftQWUZFevY","sourceUrl":"https://app.notion.com/p/3852d139bf93814db0a2c3c7db95668f",
+    "lines":[
+      {"role":"lead","pt":"Samba lê lê bateu na porta,\nSamba lê lê vai ver quem é?\nSamba lê lê é meu amor,\nSamba lê lê samba no pé.","en":"Samba lê lê knocked on the door.\nGo see who it is.\nSamba lê lê is my love,\nsamba in the feet.","zh":"Samba lê lê 敲响了门，\n去看看是谁。\nSamba lê lê 是我的爱，\n桑巴就在脚步里。"},
+      {"role":"response","pt":"Samba lê lê bateu na porta,\nSamba lê lê vai ver quem é?\nSamba lê lê é meu amor,\nSamba lê lê samba no pé.","en":"Samba lê lê knocked on the door.\nGo see who it is.\nSamba lê lê is my love,\nsamba in the feet.","zh":"Samba lê lê 敲响了门，\n去看看是谁。\nSamba lê lê 是我的爱，\n桑巴就在脚步里。"}
+    ],"note":"先把四句回应连贯唱稳，再加入其他段落。"
+  },
+  {
+    "id":"sai-sai-catarina","title":"Sai, Sai, Catarina","sourceTitle":"SAI, SAI, CATARINA","type":"Corrido","level":"入门",
+    "description":"固定回应简短，适合第一次练习领唱与合唱切换。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://youtu.be/Na03BIIqS_E","sourceUrl":"https://app.notion.com/p/3852d139bf9381b99a85d0dafdc0ef96",
+    "lines":[
+      {"role":"lead","pt":"Sai, sai, Catarina","en":"Come out, come out, Catarina.","zh":"出来吧，Catarina。"},
+      {"role":"lead","pt":"Saia do mar, venha ver Idalina","en":"Come out of the sea and see Idalina.","zh":"从海里出来，来看看 Idalina。"},
+      {"role":"response","pt":"Sai, sai, Catarina","en":"Come out, come out, Catarina.","zh":"出来吧，Catarina。"},
+      {"role":"lead","pt":"Saia do mar, venha ver, venha ver","en":"Come out of the sea, come and see, come and see.","zh":"从海里出来，来看看，来看看。"},
+      {"role":"response","pt":"Sai, sai, Catarina","en":"Come out, come out, Catarina.","zh":"出来吧，Catarina。"},
+      {"role":"lead","pt":"Saia do mar, saia do mar","en":"Come out of the sea, come out of the sea.","zh":"从海里出来，从海里出来。"},
+      {"role":"response","pt":"Sai, sai, Catarina","en":"Come out, come out, Catarina.","zh":"出来吧，Catarina。"},
+      {"role":"lead","pt":"Saia do mar, venha ver a menina","en":"Come out of the sea and see the girl.","zh":"从海里出来，来看看那女孩。"},
+      {"role":"response","pt":"Sai, sai, Catarina","en":"Come out, come out, Catarina.","zh":"出来吧，Catarina。"},
+      {"role":"lead","pt":"Saia do mar, venha ver capoeira","en":"Come out of the sea and see capoeira.","zh":"从海里出来，来看看卡波耶拉。"},
+      {"role":"response","pt":"Sai, sai, Catarina","en":"Come out, come out, Catarina.","zh":"出来吧，Catarina。"}
+    ],"note":"资料库版本含多个可替换的领唱句。"
+  },
+  {
+    "id":"santo-antonio-eu-quero-agua","title":"Santo Antônio Eu Quero Água","sourceTitle":"SANTO ANTÔNIO EU QUERO ÁGUA","type":"Corrido","level":"短篇",
+    "description":"重复结构清晰，适合练习葡语元音和齐唱。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://youtu.be/w5t71QK-eqw","sourceUrl":"https://app.notion.com/p/3852d139bf93819db885e58aae3c21d0",
+    "lines":[
+      {"role":"lead","pt":"Santo Antônio eu quero água","en":"Saint Anthony, I want water.","zh":"圣安东尼奥，我想要水。"},
+      {"role":"response","pt":"Santo Antônio eu quero água","en":"Saint Anthony, I want water.","zh":"圣安东尼奥，我想要水。"},
+      {"role":"lead","pt":"Santo Antonio eu quero água","en":"Saint Anthony, I want water.","zh":"圣安东尼奥，我想要水。"},
+      {"role":"response","pt":"Santo Antonio eu quero água","en":"Saint Anthony, I want water.","zh":"圣安东尼奥，我想要水。"},
+      {"role":"lead","pt":"Quero água pra beber","en":"I want water to drink.","zh":"我要水来饮用。"},
+      {"role":"lead","pt":"Quero água pra lavar","en":"I want water to wash.","zh":"我要水来清洗。"},
+      {"role":"lead","pt":"Quero água benzer","en":"I want water to bless.","zh":"我要水来祝福。"},
+      {"role":"lead","pt":"Eu quero água","en":"I want water.","zh":"我要水。"},
+      {"role":"response","pt":"Quero água pra beber","en":"I want water to drink.","zh":"我要水来饮用。"},
+      {"role":"response","pt":"Quero água pra lavar","en":"I want water to wash.","zh":"我要水来清洗。"},
+      {"role":"response","pt":"Quero água benzer","en":"I want water to bless.","zh":"我要水来祝福。"},
+      {"role":"response","pt":"Eu quero água","en":"I want water.","zh":"我要水。"}
+    ],"note":"Notion 资料库同步版本。"
+  },
+  {
+    "id":"na-beira-do-mar","title":"Foi na Beira do Mar","sourceTitle":"NA BEIRA DO MAR","type":"Angola","level":"进阶",
+    "description":"海边主题的 Angola 歌曲，回应段较长。","defaultToque":"song-angola-simple","defaultBpm":60,
+    "audioUrl":"https://www.youtube.com/watch?v=56goU_fXKmk&t=91s","sourceUrl":"https://app.notion.com/p/3852d139bf9381ed9fc4c5166dbab535",
+    "lines":[
+      {"role":"lead","pt":"Na beira do mar, é na beira do mar,\naprendi a jogar Capoeira de Angola\nna beira do mar.","en":"By the seaside, by the seaside,\nI learned to play Capoeira Angola\nby the seaside.","zh":"在海边，在海边，\n我学会了 Capoeira Angola\n在海边。"},
+      {"role":"response","pt":"Na beira do mar, é na beira do mar,\naprendi a jogar capoeira de angola\nna beira do mar.","en":"By the seaside, by the seaside,\nI learned to play Capoeira Angola\nby the seaside.","zh":"在海边，在海边，\n我学会了 Capoeira Angola\n在海边。"},
+      {"role":"lead","pt":"Vou m'embora que é de noite\ntão cedo não venho cá\nSe iáiá quiser me ver\nBote seu navio no mar","en":"I'm leaving because it's night\nso soon I won't come here\nIf iáiá would like to see me\nShe should put her ship in the sea","zh":"我要走了，因为天黑了\n这么早我不会再来\n如果小姐想见我\n就把她的船放到海上"},
+      {"role":"response","pt":"Na beira do mar, é na beira do mar,\naprendi a jogar capoeira de angola\nna beira do mar.","en":"By the seaside, by the seaside,\nI learned to play Capoeira Angola\nby the seaside.","zh":"在海边，在海边，\n我学会了 Capoeira Angola\n在海边。"},
+      {"role":"lead","pt":"É verdade meu amigo\nEscutei o que eu vou falar\nÉ de morrer Marcelino, Ô iaiá\nPor a Mulher de Marça","en":"It's true my friend\nListen what I'm going to say\nMarcelino it's about to die, oh iáiá\nFor Marça's woman","zh":"是真的，我的朋友\n听我说\nMarcelino 快要死了，哦小姐\n为了 Marça 的女人"},
+      {"role":"response","pt":"Na beira do mar, é na beira do mar,\naprendi a jogar capoeira de angola\nna beira do mar.","en":"By the seaside, by the seaside,\nI learned to play Capoeira Angola\nby the seaside.","zh":"在海边，在海边，\n我学会了 Capoeira Angola\n在海边。"}
+    ],"note":"截图标题按俗称显示，正式标题为 Na Beira do Mar。"
+  },
+  {
+    "id":"gunga-e-meu","title":"Gunga É Meu","sourceTitle":"GUNGA É MEU","type":"Corrido","level":"短篇",
+    "description":"围绕 Gunga 所有权的问答歌。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://www.youtube.com/watch?v=lCZGuoVKmbY","sourceUrl":"https://app.notion.com/p/3852d139bf9381d18163d7a3b32fab59",
+    "lines":[
+      {"role":"lead","pt":"Por favor me devolva esse Gunga,\nPorque esse Gunga é meu,\nVocê ta dizendo que ele é seu,\nMas foi meu Mestre quem me deu.\nGunga é meu, gunga é meu\ngunga é meu, é meu, é meu","en":"Please, give me back that Gunga,\nBecause that Gunga is mine,\nYou are saying it is yours,\nBut my master gave it to me.\nGunga is mine, gunga is mine,\nGunga is mine, is mine, is mine","zh":"请把那把 Gunga 还给我，\n因为那把 Gunga 是我的，\n你说它是你的，\n但那是我的 Mestre 给我的。\nGunga 是我的，Gunga 是我的，\nGunga 是我的，是我的，是我的。"},
+      {"role":"response","pt":"Gunga é meu, gunga é meu\ngunga é meu, é meu, é meu","en":"Gunga is mine, gunga is mine,\nGunga is mine, is mine, is mine","zh":"Gunga 是我的，Gunga 是我的，\nGunga 是我的，是我的，是我的。"},
+      {"role":"lead","pt":"Gunga é meu, gunga é meu\ngunga é meu foi meu pai que meu deu","en":"Gunga is mine, gunga is mine,\nGunga is mine my dad gave it to me","zh":"Gunga 是我的，Gunga 是我的，\nGunga 是我的，是我爸爸给我的。"},
+      {"role":"response","pt":"Gunga é meu, gunga é meu\ngunga é meu, é meu, é meu","en":"Gunga is mine, gunga is mine,\nGunga is mine, is mine, is mine","zh":"Gunga 是我的，Gunga 是我的，\nGunga 是我的，是我的，是我的。"},
+      {"role":"lead","pt":"Gunga é meu, gunga é meu\ngunga é meu foi meu Mestre que meu deu","en":"Gunga is mine, gunga is mine,\nGunga is mine my master gave it to me","zh":"Gunga 是我的，Gunga 是我的，\nGunga 是我的，是我的 Mestre 给我的。"},
+      {"role":"response","pt":"Gunga é meu, gunga é meu\ngunga é meu, é meu, é meu","en":"Gunga is mine, gunga is mine,\nGunga is mine, is mine, is mine","zh":"Gunga 是我的，Gunga 是我的，\nGunga 是我的，是我的，是我的。"},
+      {"role":"lead","pt":"Gunga é meu, gunga é meu\ngunga é meu não vou da pra ningem","en":"Gunga is mine, gunga is mine,\nGunga is mine I'm not giving it to anybody","zh":"Gunga 是我的，Gunga 是我的，\nGunga 是我的，我不会给任何人。"},
+      {"role":"response","pt":"Gunga é meu, gunga é meu\ngunga é meu, é meu, é meu","en":"Gunga is mine, gunga is mine,\nGunga is mine, is mine, is mine","zh":"Gunga 是我的，Gunga 是我的，\nGunga 是我的，是我的，是我的。"}
+    ],"note":"卡片使用数据库“音频”字段中的版本。"
+  },
+  {
+    "id":"ai-meu-navio-vai-navegar","title":"Ai Ai, Meu Navio Vai Navegar","sourceTitle":"AI AI MEU NAVIO VAI NAVEGAR","type":"Corrido","level":"短篇",
+    "description":"重复领唱句的短 corrido，以航海为主题。","defaultToque":"song-angola-simple","defaultBpm":60,
+    "audioUrl":"https://www.youtube.com/watch?v=laMAmNo25Vk","sourceUrl":"https://app.notion.com/p/AI-AI-MEU-NAVIO-VAI-NAVEGAR-3862d139bf9381f1a2c4ffa4f44c898c","lines":[
+      {"role":"lead","pt":"Ai ai, meu navio vai navegar","en":"Ai ai, my ship will sail","zh":"Ai ai，我的船将要航行"},
+      {"role":"response","pt":"Ai ai, meu navio vai navegar","en":"Ai ai, my ship will sail","zh":"Ai ai，我的船将要航行"},
+      {"role":"lead","pt":"Ai ai, meu navio vai navegar","en":"Ai ai, my ship will sail","zh":"Ai ai，我的船将要航行"},
+      {"role":"response","pt":"Ai ai, meu navio vai navegar","en":"Ai ai, my ship will sail","zh":"Ai ai，我的船将要航行"},
+      {"role":"lead","pt":"Nas água doce e água de sal","en":"In the fresh water and salt water","zh":"在淡水和咸水之中"},
+      {"role":"lead","pt":"Nas água doce e água de sal","en":"In the fresh water and salt water","zh":"在淡水和咸水之中"},
+      {"role":"response","pt":"Nas água doce e água de sal","en":"In the fresh water and salt water","zh":"在淡水和咸水之中"},
+      {"role":"response","pt":"Nas água doce e água de sal","en":"In the fresh water and salt water","zh":"在淡水和咸水之中"}
+    ],"note":"不同团体可能写作 Traz água doce e água de sal。参考录音与卡波耶拉图卢兹团体版本。"
+  },
+  {
+    "id":"ai-ai-aide","title":"Ai, Ai, Aidê","sourceTitle":"AI AI AIDE","type":"Corrido","level":"入门",
+    "description":"短回应配合多个领唱提示句。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://www.youtube.com/watch?v=uiYy4tw3nDg","sourceUrl":"https://app.notion.com/p/3852d139bf9381a8bee2f406815ec9c8",
+    "lines":[
+      {"role":"lead","pt":"Ai ai aide\nJoga bonito que eu quero aprender","en":"Ai ai aide.\nPlay beautifully so that I can learn.","zh":"Ai ai aide。\n好好地玩，让我可以学习。"},
+      {"role":"response","pt":"Ai ai aide","en":"Ai ai aide.","zh":"Ai ai aide。"},
+      {"role":"lead","pt":"Ja commeça vai voce","en":"It's starting you go.","zh":"要开始了，你来。"},
+      {"role":"response","pt":"Ai ai aide","en":"Ai ai aide.","zh":"Ai ai aide。"},
+      {"role":"lead","pt":"Joga bonito que eu quero ver","en":"Play beautifully so that I can see.","zh":"好好地玩，让我可以看到。"},
+      {"role":"response","pt":"Ai ai aide","en":"Ai ai aide.","zh":"Ai ai aide。"},
+      {"role":"lead","pt":"Joga bonito que povo que ver","en":"Play beautifully so that the people can see.","zh":"好好地玩，让大家可以看到。"},
+      {"role":"response","pt":"Ai ai aide","en":"Ai ai aide.","zh":"Ai ai aide。"}
+    ],"note":"不同团体可能写作 Aidê。"
+  },
+  {
+    "id":"beira-mar-ioio","title":"Beira Mar Ioiô","sourceTitle":"BEIRA MAR","type":"Corrido","level":"入门",
+    "description":"以 Ioiô / Iaiá 交替回应的海边短歌。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://www.youtube.com/watch?v=KOK5M0V0zo0","sourceUrl":"https://app.notion.com/p/3852d139bf9381299dd9db9ca4ccbd75",
+    "lines":[
+      {"role":"lead","pt":"Beira mar Ioio, Beira mar Iaia","en":"Seaside my master, seaside my mistress.","zh":"海边啊我的主人，海边啊我的女主人。"},
+      {"role":"response","pt":"Beira mar iô iô, Beira mar ia ia","en":"Seaside my master, seaside my mistress.","zh":"海边啊我的主人，海边啊我的女主人。"},
+      {"role":"lead","pt":"Beira mar iô iô, Beira mar ia ia","en":"Seaside my master, seaside my mistress.","zh":"海边啊我的主人，海边啊我的女主人。"},
+      {"role":"response","pt":"Beira mar iô iô, Beira mar ia ia","en":"Seaside my master, seaside my mistress.","zh":"海边啊我的主人，海边啊我的女主人。"},
+      {"role":"lead","pt":"Beira mar, beira mar","en":"Seaside, seaside.","zh":"海边，海边。"},
+      {"role":"response","pt":"É de iô iô","en":"It belongs to the master.","zh":"属于主人。"},
+      {"role":"lead","pt":"Beira mar, beira mar","en":"Seaside, seaside.","zh":"海边，海边。"},
+      {"role":"response","pt":"É de ia ia","en":"It belongs to the mistress.","zh":"属于女主人。"}
+    ],"note":"Ioiô / Iaiá 是历史语境中的称谓，应结合文化背景理解。"
+  },
+  {
+    "id":"vim-no-balanco-do-mar","title":"Vim no Balanço do Mar","sourceTitle":"VIM NO BALANÇO DO MAR","type":"Ladainha","level":"进阶",
+    "description":"涉及跨大西洋奴隶贸易记忆的长篇歌曲。","defaultToque":"song-angola-simple","defaultBpm":60,
+    "audioUrl":"https://www.youtube.com/watch?v=SsjIsOi2Ybw","sourceUrl":"https://app.notion.com/p/3852d139bf9381f39d8fec6f59ec8284",
+    "lines":[
+      {"role":"lead","pt":"Vim no balanço do mar lá de Angola\nVim no balanço do mar lá da Guiné\nVim no balanço do mar de Moçambique\nSó quem veio sabem como é","en":"I came on the rocking sea from Angola\nI came on the rocking sea from Guinea\nI came on the rocking sea from Mozambique\nOnly those who came know how it is","zh":"我随着海浪从安哥拉而来\n我随着海浪从几内亚而来\n我随着海浪从莫桑比克而来\n只有亲历者知道那是什么感受"},
+      {"role":"response","pt":"Vim no balanço do mar lá de Angola\nVim no balanço do mar lá da Guiné\nVim no balanço do mar de Moçambique\nSó quem veio sabem como é","en":"I came on the rocking sea from Angola\nI came on the rocking sea from Guinea\nI came on the rocking sea from Mozambique\nOnly those who came know how it is","zh":"我随着海浪从安哥拉而来\n我随着海浪从几内亚而来\n我随着海浪从莫桑比克而来\n只有亲历者知道那是什么感受"},
+      {"role":"lead","pt":"Vim no navio negreiro\nCom uma corrente no pé\nVim trabalhar como escravo\nNa colheita do café","en":"I came on a slave ship\nWith chains around my ankles\nI came to work as a slave\nTo harvest coffee","zh":"我乘着奴隶船而来\n脚上戴着镣铐\n我来做奴隶\n在咖啡田里劳作"},
+      {"role":"response","pt":"Vim no balanço do mar lá de Angola\nVim no balanço do mar lá da Guiné\nVim no balanço do mar de Moçambique\nSó quem veio sabem como é","en":"I came on the rocking sea from Angola\nI came on the rocking sea from Guinea\nI came on the rocking sea from Mozambique\nOnly those who came know how it is","zh":"我随着海浪从安哥拉而来\n我随着海浪从几内亚而来\n我随着海浪从莫桑比克而来\n只有亲历者知道那是什么感受"},
+      {"role":"lead","pt":"Hoje sou negro liberto\nA escravidão acabou\nMas eu sinto saudades\nDa terra que la ficou","en":"Today I am a free black man\nSlavery has ended\nBut I miss\nThe land that was left behind","zh":"今天我是自由的黑人\n奴隶制已经结束\n但我怀念\n那片远去的土地"},
+      {"role":"response","pt":"Vim no balanço do mar lá de Angola\nVim no balanço do mar lá da Guiné\nVim no balanço do mar de Moçambique\nSó quem veio sabem como é","en":"I came on the rocking sea from Angola\nI came on the rocking sea from Guinea\nI came on the rocking sea from Mozambique\nOnly those who came know how it is","zh":"我随着海浪从安哥拉而来\n我随着海浪从几内亚而来\n我随着海浪从莫桑比克而来\n只有亲历者知道那是什么感受"},
+      {"role":"lead","pt":"Vim no balanço do mar lá de Angola\nVim no balanço do mar lá da Guiné\nVim no balanço do mar de Moçambique\nSó quem veio sabem como é","en":"I came on the rocking sea from Angola\nI came on the rocking sea from Guinea\nI came on the rocking sea from Mozambique\nOnly those who came know how it is","zh":"我随着海浪从安哥拉而来\n我随着海浪从几内亚而来\n我随着海浪从莫桑比克而来\n只有亲历者知道那是什么感受"},
+      {"role":"response","pt":"Vim no balanço do mar lá de Angola\nVim no balanço do mar lá da Guiné\nVim no balanço do mar de Moçambique\nSó quem veio sabem como é","en":"I came on the rocking sea from Angola\nI came on the rocking sea from Guinea\nI came on the rocking sea from Mozambique\nOnly those who came know how it is","zh":"我随着海浪从安哥拉而来\n我随着海浪从几内亚而来\n我随着海浪从莫桑比克而来\n只有亲历者知道那是什么感受"}
+    ],"note":"内容涉及奴隶制历史，应配合历史资料理解。"
+  },
+  {
+    "id":"parana-e","title":"Paraná Ê","sourceTitle":"PARANÁ Ê, PARANÁ Ê, PARANÁ","type":"Corrido","level":"入门",
+    "description":"经典 Paraná 回应歌，领唱句可以不断替换。","defaultToque":"song-angola-simple","defaultBpm":70,
+    "audioUrl":"https://www.youtube.com/watch?v=Uph2L5VATck&t=28s","sourceUrl":"https://app.notion.com/p/3852d139bf9381d8af13d5a4422c6826",
+    "lines":[
+      {"role":"lead","pt":"Vou dizer à minha mulher, Paraná\nCapoeira me venceu, Paraná","en":"I will tell my wife, Paraná\nThat capoeira won [the war], Paraná","zh":"我要告诉我的妻子，Paraná\n卡波耶拉战胜了我，Paraná"},
+      {"role":"response","pt":"Paraná ê, Paraná ê, Paraná","en":"Paraná ê, Paraná ê, Paraná.","zh":"Paraná ê，Paraná ê，Paraná。"},
+      {"role":"lead","pt":"Ela quis bater o pé firme, Paraná\nIsso não aconteceu, Paraná","en":"It wanted to stamp its foot hard, Paraná\nThis did not happen, Paraná","zh":"它想重重跺脚，Paraná\n但这没有发生，Paraná"},
+      {"role":"response","pt":"Paraná ê, Paraná ê, Paraná","en":"Paraná ê, Paraná ê, Paraná.","zh":"Paraná ê，Paraná ê，Paraná。"},
+      {"role":"lead","pt":"A mulher para ser bonita, Paraná\nNão precisa se pintar, Paraná","en":"A beautiful woman, Paraná\nDoesn't need make-up, Paraná","zh":"一个美丽的女人，Paraná\n不需要化妆，Paraná"},
+      {"role":"response","pt":"Paraná ê, Paraná ê, Paraná","en":"Paraná ê, Paraná ê, Paraná.","zh":"Paraná ê，Paraná ê，Paraná。"},
+      {"role":"lead","pt":"Eu aqui não sou querido, Paraná\nMas na minha terra eu sou, Paraná","en":"I'm not loved here, Paraná\nBut I am in my homeland, Paraná","zh":"我在这里不受欢迎，Paraná\n但在我的家乡我是受欢迎的，Paraná"},
+      {"role":"response","pt":"Paraná ê, Paraná ê, Paraná","en":"Paraná ê, Paraná ê, Paraná.","zh":"Paraná ê，Paraná ê，Paraná。"},
+      {"role":"lead","pt":"Vou embora pra Bahia, Paraná\nPorque lá é meu lugar, Paraná","en":"I'm leaving to Bahia, Paraná\nBecause that is my place, Paraná","zh":"我要去巴伊亚，Paraná\n因为那是属于我的地方，Paraná"},
+      {"role":"response","pt":"Paraná ê, Paraná ê, Paraná","en":"Paraná ê, Paraná ê, Paraná.","zh":"Paraná ê，Paraná ê，Paraná。"},
+      {"role":"lead","pt":"Eu sou braço de maré, Paraná\nMas eu sou o mar sem fim, Paraná","en":"I'm on the tide arms, Paraná\nBut I'm an endless sea, Paraná","zh":"我是潮汐的臂膀，Paraná\n但我是无尽的大海，Paraná"},
+      {"role":"response","pt":"Paraná ê, Paraná ê, Paraná","en":"Paraná ê, Paraná ê, Paraná.","zh":"Paraná ê，Paraná ê，Paraná。"},
+      {"role":"lead","pt":"Vou me embora, vou me embora, Paraná\nComo eu já disse que vou, Paraná","en":"I'm leaving, I'm leaving, Paraná\nLike I said I was, Paraná","zh":"我要走了，我要走了，Paraná\n就像我说过的那样，Paraná"},
+      {"role":"response","pt":"Paraná ê, Paraná ê, Paraná","en":"Paraná ê, Paraná ê, Paraná.","zh":"Paraná ê，Paraná ê，Paraná。"}
+    ],"note":"数据库音频字段误填文章链接；此处采用同页正文列出的 YouTube 版本。"
+  },
+  {
+    "id":"folha-seca","title":"Eu Pisei na Folha Seca","sourceTitle":"FOLHA SECA","type":"Corrido","level":"短篇",
+    "description":"用落叶拟声练习节奏和发音。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://www.youtube.com/watch?v=sFHffl4-Vgg","sourceUrl":"https://app.notion.com/p/3852d139bf938166acb3da2abfa138a3",
+    "lines":[
+      {"role":"lead","pt":"Eu pisei na folha seca\nEu ouvi fazer xuê, xuà\nXuê, xuê, xuê, xuà","en":"I stepped on the dry leaf\nI heard it do xuê, xuà\nXuê, xuê, xuê, xuà","zh":"我踩在干叶子上\n听见它发出 xuê, xuà 的声音\nXuê, xuê, xuê, xuà"},
+      {"role":"response","pt":"Eu ouvi fazer xuê, xuà","en":"I heard it do xuê, xuà.","zh":"我听见它发出 xuê, xuà 的声音。"},
+      {"role":"lead","pt":"Xuê, xuê, xuê, xuà","en":"Xuê, xuê, xuê, xuà.","zh":"Xuê, xuê, xuê, xuà。"},
+      {"role":"response","pt":"Eu ouvi fazer xuê, xuà","en":"I heard it do xuê, xuà.","zh":"我听见它发出 xuê, xuà 的声音。"}
+    ],"note":"拟声词拼写在不同版本中可能不同。"
+  },
+  {
+    "id":"a-bananeira-caiu","title":"Facão Bateu em Baixo","sourceTitle":"A BANANEIRA CAIU","type":"Corrido","level":"短篇",
+    "description":"截图按领唱句命名；正式标题为 A Bananeira Caiu。","defaultToque":"song-angola-simple","defaultBpm":70,
+    "audioUrl":"https://youtu.be/GgnqOZfS7ew","sourceUrl":"https://app.notion.com/p/3852d139bf938195802bf842777898d0",
+    "lines":[
+      {"role":"lead","pt":"O facão bateu em baixo","en":"The machete hit the bottom.","zh":"砍刀向下劈去。"},
+      {"role":"response","pt":"A bananeira caiu","en":"The banana tree fell.","zh":"香蕉树倒下了。"},
+      {"role":"lead","pt":"O facão bateu em baixo","en":"The machete hit the bottom.","zh":"砍刀向下劈去。"},
+      {"role":"response","pt":"A bananeira caiu","en":"The banana tree fell.","zh":"香蕉树倒下了。"},
+      {"role":"lead","pt":"Cai cai bananeira\nRabo de arraiá não é rasteira","en":"Fall fall banana tree\nRabo de arraiá isn't rasteira.","zh":"倒下吧香蕉树\narraiá 尾巴不是 rasteira。"},
+      {"role":"response","pt":"Cai cai bananeira\nRabo de arraiá não é rasteira","en":"Fall fall banana tree\nRabo de arraiá isn't rasteira.","zh":"倒下吧香蕉树\narraiá 尾巴不是 rasteira。"}
+    ],"note":"常在有人被扫倒或跌倒时唱；注意场合与团体习惯。"
+  },
+  {
+    "id":"eu-vi-o-sol-e-a-lua","title":"Eu Vi o Sol, Vi a Lua Clarear","sourceTitle":"EU VI O SOL, VI A LUA CLAREAR","type":"Corrido","level":"短篇",
+    "description":"太阳月亮照耀甘蔗田的经典问答歌。","defaultToque":"song-angola-simple","defaultBpm":60,
+    "audioUrl":"","sourceUrl":"https://app.notion.com/p/EU-VI-O-SOL-VI-A-LUA-CLAREAR-3862d139bf9381779d2bedbb723afe40",
+    "lines":[
+      {"role":"lead","pt":"A estrela do São Cosme clareou","en":"The star of São Cosme shone","zh":"圣科斯梅的星星照亮了"},
+      {"role":"response","pt":"Eu vi o sol, vi a lua clarear\nEu vi meu bem dentro do canavial","en":"I saw the sun, I saw the moon shine\nI saw my love in the sugarcane field","zh":"我看见太阳，看见月亮照耀\n我在甘蔗田里看到我的爱人"},
+      {"role":"lead","pt":"Menina tu és da Suça, és de quem?","en":"Girl, you are from Suça, whose are you?","zh":"姑娘，你来自苏萨，你是谁家的？"},
+      {"role":"response","pt":"Eu vi o sol, vi a lua clarear\nEu vi meu bem dentro do canavial","en":"I saw the sun, I saw the moon shine\nI saw my love in the sugarcane field","zh":"我看见太阳，看见月亮照耀\n我在甘蔗田里看到我的爱人"},
+      {"role":"lead","pt":"É verdade meu amigo, eu vi","en":"It's true my friend, I saw it","zh":"是真的我的朋友，我看见了"},
+      {"role":"response","pt":"Eu vi o sol, vi a lua clarear\nEu vi meu bem dentro do canavial","en":"I saw the sun, I saw the moon shine\nI saw my love in the sugarcane field","zh":"我看见太阳，看见月亮照耀\n我在甘蔗田里看到我的爱人"},
+      {"role":"lead","pt":"No canavial eu vi meu bem","en":"In the sugarcane field I saw my love","zh":"在甘蔗田里我看到我的爱人"},
+      {"role":"response","pt":"Eu vi o sol, vi a lua clarear\nEu vi meu bem dentro do canavial","en":"I saw the sun, I saw the moon shine\nI saw my love in the sugarcane field","zh":"我看见太阳，看见月亮照耀\n我在甘蔗田里看到我的爱人"}
+    ]
+  },
+  {
+    "id":"vadeia-sinha-sinho","title":"Vadeia Sinhá Sinhô","sourceTitle":"VADEIA SINHA E SINHO","type":"Corrido","level":"入门",
+    "description":"以 Vadeia 为主题呼应的问答歌。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"","sourceUrl":"https://app.notion.com/p/VADEIA-SINHA-E-SINHO-3862d139bf93812e9394e192ee4251c0",
+    "lines":[
+      {"role":"lead","pt":"Vadeia Sinha e Sinho\nVadeia Iaia e Ioio\nVadeia que tem axé pra vadiar","en":"Vadeia, master and mistress\nVadeia, lady and lord\nVadeia, who has axé to vadiar","zh":"Vadeia，先生和夫人\nVadeia，小姐和少爷\nVadeia，有能量来舞动"},
+      {"role":"response","pt":"Vadeia Sinha e Sinho\nVadeia Iaia e Ioio\nVadeia que tem axé pra vadiar","en":"Vadeia, master and mistress\nVadeia, lady and lord\nVadeia, who has axé to vadiar","zh":"Vadeia，先生和夫人\nVadeia，小姐和少爷\nVadeia，有能量来舞动"},
+      {"role":"lead","pt":"O vadeia","en":"Oh vadeia","zh":"哦，舞动"},
+      {"role":"response","pt":"Sinha Sinho","en":"Master and mistress","zh":"先生和夫人"},
+      {"role":"lead","pt":"O vadeia","en":"Oh vadeia","zh":"哦，舞动"},
+      {"role":"response","pt":"Iaia Ioio","en":"Lady and lord","zh":"小姐和少爷"},
+      {"role":"lead","pt":"O Vadeia","en":"Oh vadeia","zh":"哦，舞动"},
+      {"role":"response","pt":"Que tem axé pra vadiar","en":"Who has axé to vadiar","zh":"有能量来舞动"}
+    ]
+  },
+  {
+    "id":"zum-zum-zum","title":"Zum Zum Zum, Capoeira Mata Um","sourceTitle":"ZUM ZUM ZUM, CAPOEIRA MATA UM","type":"Corrido","level":"短篇",
+    "description":"经典马自达广告曲来源，三段式问答结构。","defaultToque":"song-angola-simple","defaultBpm":70,
+    "audioUrl":"","sourceUrl":"https://app.notion.com/p/ZUM-ZUM-ZUM-CAPOEIRA-MATA-UM-3862d139bf9381589924eabdab3dd3af",
+    "lines":[
+      {"role":"lead","pt":"Zum zum zum","en":"Zoom zoom zoom","zh":"嗡嗡嗡"},
+      {"role":"lead","pt":"Capoeira mata um","en":"Capoeira can kill one","zh":"卡波耶拉能杀死一人"},
+      {"role":"lead","pt":"Zum zum zum","en":"Zoom zoom zoom","zh":"嗡嗡嗡"},
+      {"role":"lead","pt":"Capoeira mata um","en":"Capoeira can kill one","zh":"卡波耶拉能杀死一人"},
+      {"role":"lead","pt":"Zum zum zum","en":"Zoom zoom zoom","zh":"嗡嗡嗡"},
+      {"role":"lead","pt":"Capoeira mata um","en":"Capoeira can kill one","zh":"卡波耶拉能杀死一人"},
+      {"role":"lead","pt":"Zum zum zum","en":"Zoom zoom zoom","zh":"嗡嗡嗡"},
+      {"role":"lead","pt":"Capoeira mata um","en":"Capoeira can kill one","zh":"卡波耶拉能杀死一人"},
+      {"role":"lead","pt":"Onde tem marimbondo?","en":"Where are there wasps?","zh":"哪里有马蜂？"},
+      {"role":"response","pt":"É zum zum zum!","en":"It's zoom zoom zoom!","zh":"是嗡嗡嗡！"},
+      {"role":"lead","pt":"Onde tem marimbondo?","en":"Where are there wasps?","zh":"哪里有马蜂？"},
+      {"role":"response","pt":"É zum zum zum!","en":"It's zoom zoom zoom!","zh":"是嗡嗡嗡！"},
+      {"role":"lead","pt":"Onde tem marimbondo?","en":"Where are there wasps?","zh":"哪里有马蜂？"},
+      {"role":"response","pt":"É zum zum zum!","en":"It's zoom zoom zoom!","zh":"是嗡嗡嗡！"},
+      {"role":"lead","pt":"Onde tem marimbondo?","en":"Where are there wasps?","zh":"哪里有马蜂？"},
+      {"role":"response","pt":"É zum zum zum!","en":"It's zoom zoom zoom!","zh":"是嗡嗡嗡！"},
+      {"role":"lead","pt":"O A O A E","en":"Oh ah oh ah yeh","zh":"哦啊哦啊耶"},
+      {"role":"response","pt":"Quero ver bater","en":"I want to see it hit","zh":"我想看到击打"},
+      {"role":"response","pt":"Quero ver cair","en":"I want to see it fall","zh":"我想看到倒下"},
+      {"role":"lead","pt":"O A O A E","en":"Oh ah oh ah yeh","zh":"哦啊哦啊耶"},
+      {"role":"response","pt":"Quero ver bater","en":"I want to see it hit","zh":"我想看到击打"},
+      {"role":"response","pt":"Quero ver cair","en":"I want to see it fall","zh":"我想看到倒下"},
+      {"role":"lead","pt":"O A O A E","en":"Oh ah oh ah yeh","zh":"哦啊哦啊耶"},
+      {"role":"response","pt":"Quero ver bater","en":"I want to see it hit","zh":"我想看到击打"},
+      {"role":"response","pt":"Quero ver cair","en":"I want to see it fall","zh":"我想看到倒下"}
+    ]
+  },
+  {
+    "id":"cajue","title":"Cajuê","sourceTitle":"CAJUÊ","type":"Corrido","level":"短篇",
+    "description":"每句领唱后以 Cajuê 回应的经典问答歌。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"","sourceUrl":"https://app.notion.com/p/CAJU-3862d139bf938197a8bdcd3332fc29e1",
+    "lines":[
+      {"role":"lead","pt":"Vou mandar eu vou","en":"I will send, I will","zh":"我要派人去"},
+      {"role":"response","pt":"Cajuê","en":"Cajuê","zh":"Cajuê"},
+      {"role":"lead","pt":"Eu mandar Boiá","en":"I will send Boiá","zh":"我派Boiá去"},
+      {"role":"response","pt":"Cajuê","en":"Cajuê","zh":"Cajuê"},
+      {"role":"lead","pt":"Ô menina linda","en":"Oh beautiful girl","zh":"哦美丽的姑娘"},
+      {"role":"response","pt":"Cajuê","en":"Cajuê","zh":"Cajuê"},
+      {"role":"lead","pt":"Venha me buscar","en":"Come get me","zh":"来接我吧"},
+      {"role":"response","pt":"Cajuê","en":"Cajuê","zh":"Cajuê"},
+      {"role":"lead","pt":"Mas eu vou","en":"But I'll go","zh":"但我会去"},
+      {"role":"response","pt":"Cajuê","en":"Cajuê","zh":"Cajuê"},
+      {"role":"lead","pt":"Boiá","en":"Boiá","zh":"Boiá"},
+      {"role":"response","pt":"Cajuê","en":"Cajuê","zh":"Cajuê"},
+      {"role":"lead","pt":"Mandar eu vou","en":"I will send","zh":"我会派去"},
+      {"role":"response","pt":"Cajuê","en":"Cajuê","zh":"Cajuê"},
+      {"role":"lead","pt":"Eu mandar Boiá","en":"I will send Boiá","zh":"我派Boiá去"},
+      {"role":"response","pt":"Cajuê","en":"Cajuê","zh":"Cajuê"}
+    ]
+  },
+  {
+    "id":"mandei-quebrar-o-coco","title":"Mandei Quebrar o Coco","sourceTitle":"MANDEI QUEBRAR O COCO","type":"Corrido","level":"短篇",
+    "description":"以斧头敲椰子为意象的问答歌。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"","sourceUrl":"https://app.notion.com/p/MANDEI-QUEBRAR-O-COCO-3862d139bf9381979845c1058b256a79",
+    "lines":[
+      {"role":"lead","pt":"Mandei quebrar o coco\nMandei quebrar o coco\nNa boca do meu Machado,\nMandei quebrar o coco!","en":"I ordered to break the coconut\nI ordered to break the coconut\nAt the mouth of my axe,\nI ordered to break the coconut!","zh":"我让人敲椰子\n我让人敲椰子\n在我的斧刃上\n我让人敲椰子！"},
+      {"role":"response","pt":"Mandei quebrar o coco\nMandei quebrar o coco\nNa boca do meu Machado,\nMandei quebrar o coco!","en":"I ordered to break the coconut\nI ordered to break the coconut\nAt the mouth of my axe,\nI ordered to break the coconut!","zh":"我让人敲椰子\n我让人敲椰子\n在我的斧刃上\n我让人敲椰子！"},
+      {"role":"lead","pt":"Quebrei o coco!","en":"I broke the coconut!","zh":"我敲开了椰子！"},
+      {"role":"response","pt":"no meu Machado!","en":"on my axe!","zh":"在我的斧头上！"}
+    ]
+  },
+  {
+    "id":"la-laue","title":"Lá Lauê","sourceTitle":"LA LAUE (LUTA E BRINCA)","type":"Corrido","level":"短篇",
+    "description":"以 Bem-te-vi 鸟鸣声为灵感，领唱与固定回应交替的短曲。","defaultToque":"song-angola-simple","defaultBpm":70,
+    "audioUrl":"","sourceUrl":"https://app.notion.com/p/3852d139bf9381cd8e68dc5d1f2c0dc9",
+    "lines":[
+      {"role":"lead","pt":"Bem-te-vi voou, voou","en":"Bem-te-vi flew, flew","zh":"Bem-te-vi 飞了，飞了"},
+      {"role":"lead","pt":"Bem-te-vi voou, voou","en":"Bem-te-vi flew, flew","zh":"Bem-te-vi 飞了，飞了"},
+      {"role":"lead","pt":"Deixa voar","en":"Let it fly","zh":"让它飞吧"},
+      {"role":"response","pt":"Lá lauê lauê lauê lauê","en":"Lá lauê lauê lauê lauê","zh":"Lá lauê lauê lauê lauê"},
+      {"role":"response","pt":"Lá lauê lauê lauê lauê","en":"Lá lauê lauê lauê lauê","zh":"Lá lauê lauê lauê lauê"},
+      {"role":"lead","pt":"Que som o que arte é essa\nde luta e brincadeira","en":"What a sound, what art is this\nof fight and playfulness","zh":"什么声音，这是什么艺术\n战斗与玩乐"},
+      {"role":"lead","pt":"Que roda maravilhosa é essa\nÉ o Axé capoeira","en":"What a marvellous roda is this\nIt is Axé capoeira","zh":"多么美妙的 roda\n这是 Axé 卡波耶拉"},
+      {"role":"lead","pt":"Em cada som, em cada toque\nEm cada ginga, tem um estilo de jogo","en":"In each sound, in each beat\nIn each ginga, has a style of play","zh":"在每个声音，每个节奏\n每个 ginga 中，都有一种游戏风格"},
+      {"role":"response","pt":"Em cada som, em cada toque\nEm cada ginga, tem um estilo de jogo","en":"In each sound, in each beat\nIn each ginga, has a style of play","zh":"在每个声音，每个节奏\n每个 ginga 中，都有一种游戏风格"},
+      {"role":"lead","pt":"Lauê lauê lá...","en":"Lauê lauê lá...","zh":"Lauê lauê lá..."},
+      {"role":"response","pt":"Lá lauê lauê lauê lauê","en":"Lá lauê lauê lauê lauê","zh":"Lá lauê lauê lauê lauê"}
+    ],"note":"参考 lalaue.com 版本（Mestre Barrão）。"
+  },
+  {
+    "id":"dona-maria-como-vai-voce","title":"Dona Maria, Como Vai Você","sourceTitle":"DONA MARIA COMO VAI VOCE","type":"Corrido","level":"入门",
+    "description":"每句领唱后以 Dona Maria 回应的经典问答歌。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://youtu.be/_1rfdO7ZzQE","sourceUrl":"https://app.notion.com/p/DONA-MARIA-COMO-VAI-VOCE-3852d139bf93817284c6d2cb0f0092af",
+    "lines":[
+      {"role":"lead","pt":"E vai você, e vai você","en":"And you go, you go","zh":"你去吧，你去吧"},
+      {"role":"response","pt":"Dona Maria, como vai você?","en":"Dona Maria, how are you doing?","zh":"Dona Maria，你好吗？"},
+      {"role":"lead","pt":"E pega na vassoura como vai você","en":"And pick up the broom, how are you doing?","zh":"拿起扫帚，你好吗？"},
+      {"role":"response","pt":"Dona Maria, como vai você?","en":"Dona Maria, how are you doing?","zh":"Dona Maria，你好吗？"},
+      {"role":"lead","pt":"E joga bonito que eu quero aprender","en":"And play beautifully, 'cause I want to learn","zh":"好好地玩，因为我想学"},
+      {"role":"response","pt":"Dona Maria, como vai você?","en":"Dona Maria, how are you doing?","zh":"Dona Maria，你好吗？"},
+      {"role":"lead","pt":"E vai você, e vai você","en":"And you go, you go","zh":"你去吧，你去吧"},
+      {"role":"response","pt":"Dona Maria, como vai você?","en":"Dona Maria, how are you doing?","zh":"Dona Maria，你好吗？"},
+      {"role":"lead","pt":"O joga bonito que eu quero aprender","en":"Play beautifully so that I can learn","zh":"好好地玩，让我可以学"},
+      {"role":"response","pt":"Dona Maria, como vai você?","en":"Dona Maria, how are you doing?","zh":"Dona Maria，你好吗？"},
+      {"role":"lead","pt":"Como vai você, como vai você","en":"How are you doing, how are you doing","zh":"你好吗，你好吗"},
+      {"role":"response","pt":"Dona Maria, como vai você?","en":"Dona Maria, how are you doing?","zh":"Dona Maria，你好吗？"},
+      {"role":"lead","pt":"Como tá você, eu quero saber","en":"How are you, I want to know","zh":"你好吗，我想知道"},
+      {"role":"response","pt":"Dona Maria, como vai você?","en":"Dona Maria, how are you doing?","zh":"Dona Maria，你好吗？"},
+      {"role":"lead","pt":"Como tá, como passou, como vai você?","en":"How are you, how's it going, how are you doing?","zh":"你好吗，过得怎样，你好吗？"},
+      {"role":"response","pt":"Dona Maria, como vai você?","en":"Dona Maria, how are you doing?","zh":"Dona Maria，你好吗？"}
+    ],"note":"来源 Senzala Glasgow 2020。"
+  },
+  {
+    "id":"dona-maria-do-camboa-ta","title":"Dona Maria do Camboatá","sourceTitle":"DONA MARIA DO CAMBOATÁ","type":"Corrido","level":"短篇",
+    "description":"讲述 Dona Maria 在市集的故事，重复回应结构。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"","sourceUrl":"https://app.notion.com/p/DONA-MARIA-DO-CAMBOAT-3852d139bf9381e9ae3efb89a4da027e",
+    "lines":[
+      {"role":"lead","pt":"Dona Maria do Camboatá\nEla chega na venda, ela manda botá","en":"Dona Maria do Camboatá\nShe comes to the market, she is calling the shots","zh":"Camboatá 的 Dona Maria\n她来到市场，她发号施令"},
+      {"role":"response","pt":"Dona Maria do Camboatá","en":"Dona Maria do Camboatá","zh":"Camboatá 的 Dona Maria"},
+      {"role":"lead","pt":"Ela chama o menino e manda comprar","en":"She calls the boy and asks to buy","zh":"她叫来男孩让他去买"},
+      {"role":"response","pt":"Dona Maria do Camboatá","en":"Dona Maria do Camboatá","zh":"Camboatá 的 Dona Maria"},
+      {"role":"lead","pt":"Se não tem, se não acha ela manda trocar","en":"If not available, she asks to change","zh":"没有的话，找不到她就换"},
+      {"role":"response","pt":"Dona Maria do Camboatá","en":"Dona Maria do Camboatá","zh":"Camboatá 的 Dona Maria"},
+      {"role":"lead","pt":"É do Camboatá, é do Camboatá","en":"She is from Camboatá, she is from Camboatá","zh":"她是 Camboatá 的，她是 Camboatá 的"},
+      {"role":"response","pt":"Dona Maria do Camboatá","en":"Dona Maria do Camboatá","zh":"Camboatá 的 Dona Maria"},
+      {"role":"lead","pt":"Ela volta na venda pra reclamar","en":"She comes back to the market to complain","zh":"她回到市场来抱怨"},
+      {"role":"response","pt":"Dona Maria do Camboatá","en":"Dona Maria do Camboatá","zh":"Camboatá 的 Dona Maria"},
+      {"role":"lead","pt":"Ela chega na venda e começa a gritar","en":"She comes to the market and starts shouting","zh":"她来到市场开始大喊"},
+      {"role":"response","pt":"Dona Maria do Camboatá","en":"Dona Maria do Camboatá","zh":"Camboatá 的 Dona Maria"},
+      {"role":"lead","pt":"Ela chega na venda e começa a gingar","en":"She comes to the market and starts to ginga","zh":"她来到市场开始摇摆"},
+      {"role":"response","pt":"Dona Maria do Camboatá","en":"Dona Maria do Camboatá","zh":"Camboatá 的 Dona Maria"},
+      {"role":"lead","pt":"Ela chega na venda e dá salto mortal","en":"She comes to the market and does a somersault","zh":"她来到市场翻了跟斗"},
+      {"role":"response","pt":"Dona Maria do Camboatá","en":"Dona Maria do Camboatá","zh":"Camboatá 的 Dona Maria"},
+      {"role":"lead","pt":"É do Camboatá, é do Camboatá","en":"She is from Camboatá, she is from Camboatá","zh":"她是 Camboatá 的，她是 Camboatá 的"},
+      {"role":"response","pt":"Dona Maria do Camboatá","en":"Dona Maria do Camboatá","zh":"Camboatá 的 Dona Maria"}
+    ],"note":"不确定 Dona Maria do Camboatá 是真有其人。来源 Senzala Glasgow 2020。"
+  },
+  {
+    "id":"oi-sim-sim-sim-oi-nao-nao-nao","title":"Oi Sim, Sim, Sim, Oi Não, Não, Não","sourceTitle":"OI SIM, SIM, SIM, OI NÃO, NÃO, NÃO","type":"Corrido","level":"入门",
+    "description":"简单问答式短曲，主唱与合唱交替。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"http://www.youtube.com/watch?v=usf5TCDTMU4","sourceUrl":"https://app.notion.com/p/OI-SIM-SIM-SIM-OI-N-O-N-O-N-O-3852d139bf938103a6aff19097deba5e",
+    "lines":[
+      {"role":"lead","pt":"Oi sim sim sim, Oi não não não","en":"Hi yes yes yes, Hi no no no","zh":"哎是是是，哎不不不"},
+      {"role":"response","pt":"Oi sim sim sim, Oi não não não","en":"Hi yes yes yes, Hi no no no","zh":"哎是是是，哎不不不"},
+      {"role":"lead","pt":"Oi não não não, Oi não não não","en":"Hi no no no, Hi no no no","zh":"哎不不不，哎不不不"},
+      {"role":"response","pt":"Oi sim sim sim, Oi não não não","en":"Hi yes yes yes, Hi no no no","zh":"哎是是是，哎不不不"},
+      {"role":"lead","pt":"Mas hoje tem, amanhã não","en":"But today you have, tomorrow not","zh":"但今天有，明天没有"},
+      {"role":"response","pt":"Oi sim sim sim, Oi não não não","en":"Hi yes yes yes, Hi no no no","zh":"哎是是是，哎不不不"},
+      {"role":"lead","pt":"Mas hoje tem, amanhã não","en":"But today you have, tomorrow not","zh":"但今天有，明天没有"},
+      {"role":"response","pt":"Oi sim sim sim, Oi não não não","en":"Hi yes yes yes, Hi no no no","zh":"哎是是是，哎不不不"},
+      {"role":"lead","pt":"Mas hoje tem, amanhã não","en":"But today you have, tomorrow not","zh":"但今天有，明天没有"},
+      {"role":"response","pt":"Oi sim sim sim, Oi não não não","en":"Hi yes yes yes, Hi no no no","zh":"哎是是是，哎不不不"},
+      {"role":"lead","pt":"Mas hoje tem, amanhã não","en":"But today you have, tomorrow not","zh":"但今天有，明天没有"},
+      {"role":"response","pt":"Oi sim sim sim, Oi não não não","en":"Hi yes yes yes, Hi no no no","zh":"哎是是是，哎不不不"}
+    ],"note":"来源 Senzala Glasgow 2020。"
+  },
+  {
+    "id":"luanda-e-meu-boi","title":"Luanda Ê, Meu Boi","sourceTitle":"LUANDA Ê, MEU BOI","type":"Corrido","level":"短篇",
+    "description":"以 Ô lêlê 为回应的短曲。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://www.youtube.com/watch?v=U_x-DiwiInY","sourceUrl":"https://app.notion.com/p/LUANDA-MEU-BOI-3852d139bf9381c5826ef1862f8c5862",
+    "lines":[
+      {"role":"lead","pt":"Luanda ê, meu boi\nLuanda ê, Pará","en":"Luanda eh, my Ox\nLuanda eh, Pará","zh":"Luanda ê，我的公牛\nLuanda ê，Pará"},
+      {"role":"response","pt":"Ô lêlê","en":"Oh lêlê","zh":"Ô lêlê"},
+      {"role":"lead","pt":"Tereza canta sentada\nÔ Marina samba de pé","en":"Tereza is singing seated\nOh Marina is dancing samba standing","zh":"Tereza 坐着唱歌\nÔ Marina 站着跳桑巴"},
+      {"role":"response","pt":"Ô lêlê","en":"Oh lêlê","zh":"Ô lêlê"},
+      {"role":"lead","pt":"Lá no cais da Bahia\nNão pode mas empacar","en":"There on the Bahia pier\nOne can't pack anymore","zh":"在 Bahia 的码头\n再也装不下了"},
+      {"role":"response","pt":"Ô lêlê","en":"Oh lêlê","zh":"Ô lêlê"},
+      {"role":"lead","pt":"Na roda de capoeira\nNão tem lêlê não tem nada","en":"In the capoeira roda\nThere is no lêlê, there is nothing","zh":"在 capoeira 的 roda 里\n没有 lêlê，什么都没有"},
+      {"role":"response","pt":"Ô lêlê","en":"Oh lêlê","zh":"Ô lêlê"},
+      {"role":"lead","pt":"Ô não tem lêlê nem lalá","en":"Oh there is no lêlê nor lalá","zh":"Ô 没有 lêlê 也没有 lalá"},
+      {"role":"response","pt":"Ô lêlê","en":"Oh lêlê","zh":"Ô lêlê"},
+      {"role":"lead","pt":"Ô laê laê laê lá","en":"Oh laê laê laê lá","zh":"Ô laê laê laê lá"},
+      {"role":"response","pt":"Ô lêlê","en":"Oh lêlê","zh":"Ô lêlê"},
+      {"role":"lead","pt":"Ô laê laê laê lá","en":"Oh laê laê laê lá","zh":"Ô laê laê laê lá"},
+      {"role":"response","pt":"Ô lêlê","en":"Oh lêlê","zh":"Ô lêlê"}
+    ],"note":"来源 Senzala Glasgow 2020。"
+  },
+  {
+    "id":"e-da-nossa-cor","title":"É da Nossa Cor","sourceTitle":"É DA NOSSA COR","type":"Corrido","level":"短篇",
+    "description":"列举 Capoeira 乐器与大师，回应 É da nossa cor。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"http://www.youtube.com/watch?v=z8v4V0CRLT0","sourceUrl":"https://app.notion.com/p/DA-NOSSA-COR-3852d139bf938163872cdf4d34a77f92",
+    "lines":[
+      {"role":"lead","pt":"Auê auê auê-ê\nLêlêlê lêlêlê lêlê-ô","en":"Auê auê auê-ê\nLêlêlê lêlêlê lêlê-ô","zh":"Auê auê auê-ê\nLêlêlê lêlêlê lêlê-ô"},
+      {"role":"response","pt":"É da nossa cor","en":"It is our colour","zh":"这是我们的颜色"},
+      {"role":"lead","pt":"Tá no sangue e na raça Brasileira\nCapoeira","en":"It's in the blood and Brazilian race\nCapoeira","zh":"在血液和巴西血统中\n卡波耶拉"},
+      {"role":"response","pt":"É da nossa cor","en":"It is our colour","zh":"这是我们的颜色"},
+      {"role":"lead","pt":"O berimbau","en":"The berimbau","zh":"Berimbau"},
+      {"role":"response","pt":"É da nossa cor","en":"It is our colour","zh":"这是我们的颜色"},
+      {"role":"lead","pt":"O pandeiro","en":"The tambourine","zh":"铃鼓"},
+      {"role":"response","pt":"É da nossa cor","en":"It is our colour","zh":"这是我们的颜色"},
+      {"role":"lead","pt":"O atabaque","en":"The atabaque","zh":"Atabaque"},
+      {"role":"response","pt":"É da nossa cor","en":"It is our colour","zh":"这是我们的颜色"},
+      {"role":"lead","pt":"O reco-reco","en":"The reco-reco","zh":"Reco-reco"},
+      {"role":"response","pt":"É da nossa cor","en":"It is our colour","zh":"这是我们的颜色"},
+      {"role":"lead","pt":"O agogô","en":"The agogô","zh":"Agogô"},
+      {"role":"response","pt":"É da nossa cor","en":"It is our colour","zh":"这是我们的颜色"},
+      {"role":"lead","pt":"Auê auê auê-ê\nLêlêlê lêlêlê lêlê-ô","en":"Auê auê auê-ê\nLêlêlê lêlêlê lêlê-ô","zh":"Auê auê auê-ê\nLêlêlê lêlêlê lêlê-ô"},
+      {"role":"response","pt":"É da nossa cor","en":"It is our colour","zh":"这是我们的颜色"},
+      {"role":"lead","pt":"Tá no sangue e na raça Brasileira\nCapoeira","en":"It's in the blood and Brazilian race\nCapoeira","zh":"在血液和巴西血统中\n卡波耶拉"},
+      {"role":"response","pt":"É da nossa cor","en":"It is our colour","zh":"这是我们的颜色"},
+      {"role":"lead","pt":"Mestre Bimba","en":"Mestre Bimba","zh":"Mestre Bimba"},
+      {"role":"response","pt":"É da nossa cor","en":"It is our colour","zh":"这是我们的颜色"},
+      {"role":"lead","pt":"Mestre Pastinha","en":"Mestre Pastinha","zh":"Mestre Pastinha"},
+      {"role":"response","pt":"É da nossa cor","en":"It is our colour","zh":"这是我们的颜色"}
+    ],"note":"来源 Senzala Glasgow 2020。"
+  },
+  {
+    "id":"a-hora-e-essa","title":"A Hora É Essa","sourceTitle":"A HORA É ESSA","type":"Corrido","level":"入门",
+    "description":"现在是时候了，Berimbau 已响起。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"https://www.youtube.com/watch?v=LKrNJupmVNM","sourceUrl":"https://app.notion.com/p/A-HORA-ESSA-3852d139bf9381f6b5e9fbac4d203405",
+    "lines":[
+      {"role":"lead","pt":"A hora é essa, a hora é essa","en":"Now is the time, now is the time","zh":"现在就是时候，现在就是时候"},
+      {"role":"response","pt":"A hora é essa, a hora é essa","en":"Now is the time, now is the time","zh":"现在就是时候，现在就是时候"},
+      {"role":"lead","pt":"Berimbau tocou na capoeira","en":"Berimbau played in Capoeira","zh":"Berimbau 在卡波耶拉中响起"},
+      {"role":"response","pt":"Berimbau tocou na capoeira","en":"Berimbau played in Capoeira","zh":"Berimbau 在卡波耶拉中响起"},
+      {"role":"lead","pt":"Berimbau tocou eu vou jogar","en":"Berimbau played I'm going to play","zh":"Berimbau 响起了，我要去玩"},
+      {"role":"response","pt":"Berimbau tocou eu vou jogar","en":"Berimbau played I'm going to play","zh":"Berimbau 响起了，我要去玩"}
+    ],"note":"来源 Senzala Glasgow 2020。"
+  },
+  {
+    "id":"la-vai-o-sol","title":"Lá Vai o Sol","titleZh":"太阳走过去了","sourceTitle":"LÁ VAI O SOL","type":"Corrido","level":"入门",
+    "description":"以 Lá vai o sol 为固定回应的短歌；公开来源待确认。","defaultToque":"song-angola-simple","defaultBpm":65,
+    "audioUrl":"","sourceUrl":"https://app.notion.com/p/38d2d139bf93817bb7cdd5e3f443c52e",
+    "lines":[
+      {"role":"lead","pt":"Lá vai (x6) o sol","en":"There goes the sun (x6).","zh":"太阳走过去了（重复六次）。"},
+      {"role":"response","pt":"Lá vai (x6) o sol","en":"There goes the sun (x6).","zh":"太阳走过去了（重复六次）。"},
+      {"role":"lead","pt":"Por cima do morro","en":"Over the hill.","zh":"越过山丘。"},
+      {"role":"response","pt":"Sol lá vai","en":"Sun, there it goes.","zh":"太阳就这样走过去。"}
+    ],"note":"歌词根据用户提供版本录入；已用 Lá vai o sol / Por cima do morro / Sol lá vai 精确检索，暂未找到可靠公开歌词或音频链接。"
+  }
+]

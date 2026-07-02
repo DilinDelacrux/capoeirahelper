@@ -1,0 +1,165 @@
+{
+  "chapters": [
+    {
+      "key": "intro-capoeira",
+      "category": "历史",
+      "title": "初识卡波耶拉",
+      "summary": "从音乐、游戏、武艺和社群理解卡波耶拉",
+      "bodyAsset": "./assets/data/knowledge/intro-capoeira.json"
+    },
+    {
+      "key": "history-lcb-introduction",
+      "category": "历史",
+      "title": "引言",
+      "summary": "按 The Little Capoeira Book 的历史脉络，先把 capoeira 看成身体、音乐、游戏和社会处境的综合体。",
+      "bodyAsset": "./assets/data/knowledge/history-lcb-introduction.json"
+    },
+    {
+      "key": "history-lcb-origins",
+      "category": "历史",
+      "title": "起源",
+      "summary": "起源不是单一答案：非洲根系、巴西环境、城市底层生活共同塑造了 capoeira。",
+      "bodyAsset": "./assets/data/knowledge/history-lcb-origins.json"
+    },
+    {
+      "key": "history-lcb-slavery",
+      "category": "历史",
+      "title": "奴隶制时期",
+      "summary": "奴隶制下的 capoeira 与压迫、逃亡、社群娱乐和自保意识纠缠在一起。",
+      "bodyAsset": "./assets/data/knowledge/history-lcb-slavery.json"
+    },
+    {
+      "key": "history-lcb-abolition",
+      "category": "历史",
+      "title": "奴隶解放时期",
+      "summary": "废奴没有让底层黑人立刻获得平等，capoeira 转入更激烈的城市边缘。",
+      "bodyAsset": "./assets/data/knowledge/history-lcb-abolition.json"
+    },
+    {
+      "key": "history-lcb-bimba-pastinha",
+      "category": "历史",
+      "title": "宾巴与帕斯蒂尼亚",
+      "summary": "大师时期：Bimba 与 Pastinha 分别塑造 Regional 与 Angola 的现代面貌。",
+      "bodyAsset": "./assets/data/knowledge/history-lcb-bimba-pastinha.json"
+    },
+    {
+      "key": "history-lcb-recent-years",
+      "category": "历史",
+      "title": "近年",
+      "summary": "从巴伊亚到巴西各地，capoeira 逐渐成为文化、教育、表演和身份实践。",
+      "bodyAsset": "./assets/data/knowledge/history-lcb-recent-years.json"
+    },
+    {
+      "key": "history-lcb-70s-80s",
+      "category": "历史",
+      "title": "20世纪70年代和80年代的卡波耶拉",
+      "summary": "团体、学院、表演和跨地区交流，让 capoeira 进入快速扩张期。",
+      "bodyAsset": "./assets/data/knowledge/history-lcb-70s-80s.json"
+    },
+    {
+      "key": "history-lcb-modern-capoeira",
+      "category": "历史",
+      "title": "卡波耶拉的现代",
+      "summary": "现代 capoeira 是全球化传统：更开放，也更需要理解来源和责任。",
+      "bodyAsset": "./assets/data/knowledge/history-lcb-modern-capoeira.json"
+    },
+    {
+      "key": "culture-enter-roda",
+      "category": "Roda",
+      "title": "先观察，再进入",
+      "summary": "进入 Roda",
+      "bodyAsset": "./assets/data/knowledge/culture-enter-roda.json"
+    },
+    {
+      "key": "culture-listen-partner",
+      "category": "Roda",
+      "title": "倾听音乐与伙伴",
+      "summary": "交流与秩序",
+      "bodyAsset": "./assets/data/knowledge/culture-listen-partner.json"
+    },
+    {
+      "key": "culture-malicia",
+      "category": "文化",
+      "title": "Malícia",
+      "summary": "读人、藏意图、设陷阱：capoeira 游戏里的战略狡黠。",
+      "bodyAsset": "./assets/data/knowledge/culture-malicia.json"
+    },
+    {
+      "key": "culture-malandragem",
+      "category": "文化",
+      "title": "Malandragem",
+      "summary": "街头智慧、游走规则和自保能力：capoeira 的社会性机敏。",
+      "bodyAsset": "./assets/data/knowledge/culture-malandragem.json"
+    },
+    {
+      "key": "culture-mandinga",
+      "category": "文化",
+      "title": "Mandinga",
+      "summary": "从护身魔法到 roda 气场：capoeira 中神秘、仪式与戏法的力量。",
+      "bodyAsset": "./assets/data/knowledge/culture-mandinga.json"
+    },
+    {
+      "key": "pt-pronunciation",
+      "category": "葡语入门",
+      "title": "葡语发音",
+      "summary": "巴西葡萄牙语发音速查表",
+      "bodyAsset": "./assets/data/knowledge/pt-pronunciation.json"
+    },
+    {
+      "key": "pt-glossary",
+      "category": "葡语入门",
+      "title": "卡波耶拉术语表",
+      "summary": "核心文化、音乐与礼仪术语",
+      "bodyAsset": "./assets/data/knowledge/pt-glossary.json"
+    },
+    {
+      "key": "pt-verbs",
+      "category": "葡语入门",
+      "title": "常见词汇（动词）",
+      "summary": "Verbs Of Capoeira",
+      "bodyAsset": "./assets/data/knowledge/pt-verbs.json"
+    },
+    {
+      "key": "pt-nouns",
+      "category": "葡语入门",
+      "title": "常见词汇（名词）",
+      "summary": "Nouns And Frequent Words",
+      "bodyAsset": "./assets/data/knowledge/pt-nouns.json"
+    },
+    {
+      "key": "pt-places",
+      "category": "葡语入门",
+      "title": "常见词汇（地点）",
+      "summary": "Places Of Capoeira",
+      "bodyAsset": "./assets/data/knowledge/pt-places.json"
+    },
+    {
+      "key": "music-song-types",
+      "category": "歌曲与音乐",
+      "title": "卡波耶拉歌曲类型",
+      "summary": "Ladainha · Chula · Corrido · Despedida",
+      "bodyAsset": "./assets/data/knowledge/music-song-types.json"
+    },
+    {
+      "key": "music-notation",
+      "category": "歌曲与音乐",
+      "title": "记谱法",
+      "summary": "声音、拍点和 dois passos 脚步落点的统一记录方法",
+      "bodyAsset": "./assets/data/knowledge/music-notation.json"
+    },
+    {
+      "key": "berimbau-bateria-tuning",
+      "category": "歌曲与音乐",
+      "title": "Berimbau 调音",
+      "summary": "比较和弦调音法与相邻调音法，理解三把 berimbau 如何服务 roda、toque 和歌唱。",
+      "bodyAsset": "./assets/data/knowledge/berimbau-bateria-tuning.json"
+    },
+    {
+      "key": "pt-characters",
+      "category": "葡语入门",
+      "title": "葡萄牙语特殊字符输入",
+      "summary": "PC Alt Code 速查",
+      "bodyAsset": "./assets/data/knowledge/pt-characters.json"
+    }
+  ]
+}

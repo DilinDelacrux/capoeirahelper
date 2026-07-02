@@ -1,0 +1,1765 @@
+{
+  "baseActions": [
+    {
+      "key": "ginga",
+      "name": "Ginga",
+      "summary": "移动",
+      "intro": "持续切换重心的三角步伐，是进入其他攻防动作的基础。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "卡波耶拉最基础的移动方式。身体在左右重心之间持续切换，双脚形成三角步伐，上身保持防护与节奏感。",
+          "clip": "1_ginga_MediaPipePose",
+          "gif": "./assets/gif/1_ginga.gif"
+        }
+      ]
+    },
+    {
+      "key": "meia-lua-frente",
+      "name": "Meia Lua de Frente",
+      "summary": "踢技 · meia_lua",
+      "intro": "从 Ginga 启动的前侧半月形踢击，扫向对手头部侧面。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Meia Lua de Frente 是卡波耶拉中最常用的踢击之一。从 Ginga 启动，前腿向外画弧扫向目标，手臂配合平衡与防护。",
+          "clip": "2_meia_lua_de_frente_MediaPipePose",
+          "gif": "./assets/gif/2_meia_lua_de_frente.gif"
+        }
+      ]
+    },
+    {
+      "key": "meia-lua-presa",
+      "name": "Meia Lua Presa",
+      "summary": "踢技 · meia_lua",
+      "intro": "Meia Lua 的变体，重心更低，踢击轨迹更贴近地面控制。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Meia Lua Presa 是 Meia Lua 系列中的低位变体。重点观察支撑脚、髋部转动、躯干下压和踢击腿回收路径。",
+          "clip": "6_meia_lua_xxxxx_MediaPipePose",
+          "gif": "./assets/gif/6_meia_lua_presa.gif"
+        }
+      ]
+    },
+    {
+      "key": "queixada",
+      "name": "Queixada",
+      "summary": "踢技 · Misc.",
+      "intro": "从 Ginga 后腿启动的弧形踢击，目标是对手下颌。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Queixada 是一个大幅度弧形踢击，以后腿画弧扫向目标。动作需要髋部充分打开，同时保持上身稳定与节奏感。",
+          "clip": "3_Queixada_MediaPipePose",
+          "gif": "./assets/gif/3_Queixada.gif"
+        }
+      ]
+    },
+    {
+      "key": "armada",
+      "name": "Armada",
+      "summary": "踢技 · armada",
+      "intro": "旋转身体的回旋踢，利用离心力产生强大打击力。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Armada 是卡波耶拉中的标志性旋转踢击。身体在支撑腿上旋转，踢击腿画出一个水平圆弧。重点观察旋转轴心的稳定性和手臂的平衡配合。",
+          "clip": "4_armada_MediaPipePose",
+          "gif": "./assets/gif/4_armada.gif"
+        }
+      ]
+    },
+    {
+      "key": "meia-lua-compasso",
+      "name": "Meia Lua de Compasso",
+      "summary": "踢技 · meia_lua",
+      "intro": "以手支撑地面的低角度半月形踢击，兼具攻击与迷惑性。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Meia Lua de Compasso 是一手撑地、一脚扫向对手的低姿态踢击。需要较好的核心控制力和肩部稳定性。动作优美但技术要求高。",
+          "clip": "5_meia_lua_de_compasso_MediaPipePose",
+          "gif": "./assets/gif/5_meia_lua_de_compasso.gif"
+        }
+      ]
+    },
+    {
+      "key": "esquiva",
+      "name": "Esquiva",
+      "summary": "移动",
+      "intro": "通过降低重心和改变身体角度避开攻击，是一组闪避动作的原型概念。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Esquiva 是闪避类动作的原型入口。具体变体已经拆成独立动作卡片，例如 Esquiva Lateral、Cocorinha 和 Baixa。当前展示中位闪避 Média 的 GIF 作为参考。",
+          "gif": "./assets/gif/9_Media_alta.gif"
+        }
+      ]
+    },
+    {
+      "key": "esquiva-lateral",
+      "name": "Esquiva Lateral",
+      "summary": "移动",
+      "intro": "侧向闪避变体，身体向一侧下沉并保留反击和回到 Ginga 的路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "侧向闪避变体。重心向一侧下沉，另一侧手臂保持防护，适合观察髋部折叠、膝盖方向和上身避让角度。",
+          "clip": "8_Esquiva_Baixa_Lateral_MediaPipePose",
+          "gif": "./assets/gif/8_Esquiva_Baixa_Lateral.gif"
+        }
+      ]
+    },
+    {
+      "key": "cocorinha",
+      "name": "Cocorinha",
+      "summary": "移动",
+      "intro": "蹲姿闪避变体，常用于避开高位攻击并衔接地面动作。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Cocorinha 是蹲姿闪避。身体下沉至深蹲位置，双手在头部前方保护。常用于闪避高位攻击，也是过渡到地面动作的桥梁。",
+          "clip": "7_cocorinha_MediaPipePose",
+          "gif": "./assets/gif/7_cocorinha.gif"
+        }
+      ]
+    },
+    {
+      "key": "baixa",
+      "name": "Esquiva Quebrada",
+      "summary": "移动",
+      "intro": "低位折身闪避，身体下沉至深蹲并侧向折叠，用于避开中高位攻击。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Esquiva Quebrada 是低位折身闪避。从 Ginga 沉入深蹲，身体向一侧弯折，手部在前方保护。重点观察重心下沉、躯干折叠角度和恢复 Ginga 的路径。",
+          "clip": "10_xxxx_baixa_MediaPipePose",
+          "gif": "./assets/gif/10_Quebrada_baixa.gif"
+        }
+      ]
+    },
+    {
+      "key": "au",
+      "name": "Aú",
+      "summary": "Au",
+      "intro": "以手支撑的侧翻动作，是卡波耶拉中最基础的过渡和规避动作之一。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Aú 是卡波耶拉中的侧手翻。双手依次落地支撑，双腿在空中打开并画弧，完成侧向翻滚。重点观察手落点位置、髋部打开幅度和落地后的朝向控制。",
+          "clip": "12_Au_MediaPipePose",
+          "gif": "./assets/gif/12_Au.gif"
+        }
+      ]
+    },
+    {
+      "key": "bananeira",
+      "name": "Bananeira",
+      "summary": "倒立",
+      "intro": "双手支撑的倒立动作，是控制与平衡的基础训练。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Bananeira 是卡波耶拉中的手倒立。双手撑地，身体竖直向上，依靠核心和肩部力量维持平衡。重点观察支撑稳定性、核心收紧和上下转换路径。",
+          "clip": "32_Bananeira_MediaPipePose",
+          "gif": "./assets/gif/32_Bananeira.gif"
+        }
+      ]
+    },
+    {
+      "key": "parafuso",
+      "name": "Parafuso",
+      "summary": "踢技 · Misc.",
+      "intro": "身体旋转的螺旋踢击，利用转体力量产生打击力。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Parafuso 是卡波耶拉中的螺旋踢。身体在旋转中起腿，踢击轨迹呈螺旋状。重点观察起腿路线、打击面、身体保护和节奏变化。",
+          "clip": "17_parafuso_MediaPipePose",
+          "gif": "./assets/gif/17_parafuso.gif"
+        }
+      ]
+    },
+    {
+      "key": "martelo",
+      "name": "Martelo",
+      "summary": "踢技 · Misc.",
+      "intro": "横向锤击式踢击，以小腿或脚背为打击面。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Martelo 是卡波耶拉中的横向锤踢。膝盖抬起后向外转动髋部，以小腿或脚背横向击出。重点观察起腿路线、髋部转动和打击面方向。",
+          "clip": "19_martelo_MediaPipePose",
+          "gif": "./assets/gif/19_martelo.gif"
+        }
+      ]
+    },
+    {
+      "key": "chapa",
+      "name": "Chapa",
+      "summary": "踢技 · Misc.",
+      "intro": "前向推踢，以脚底为打击面，目标是对手躯干。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Chapa 是卡波耶拉中的前向推踢。膝盖抬起后向前蹬出，以脚底推击目标。重点观察起腿路线、打击面和身体保护。",
+          "clip": "20_chapa_MediaPipePose",
+          "gif": "./assets/gif/20_chapa.gif"
+        }
+      ]
+    },
+    {
+      "key": "gancho",
+      "name": "Gancho",
+      "summary": "踢技 · Misc.",
+      "intro": "从侧面勾向对手的弧线踢击，利用腿部摆动产生力量。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Gancho 是卡波耶拉中的勾踢。腿部从侧面勾起，形成勾状弧线踢击。重点观察起腿路线、髋部转动和身体保护。",
+          "clip": "21_gancho_MediaPipePose",
+          "gif": "./assets/gif/21_gancho.gif"
+        }
+      ]
+    },
+    {
+      "key": "macaco",
+      "name": "Macaco",
+      "summary": "Macaco",
+      "intro": "向后翻腾动作，从深蹲姿势起跳向后翻滚。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Macaco 是卡波耶拉中的后桥翻。从深蹲或低位开始，髋部顶起、肩背依次落地，完成向后翻滚。重点观察髋部顶起、肩背打开、手脚落点和安全落地。",
+          "clip": "24_Macaco_MediaPipePose",
+          "gif": "./assets/gif/24_Macaco.gif"
+        }
+      ]
+    },
+    {
+      "key": "raiz",
+      "name": "Raiz",
+      "summary": "Raiz",
+      "intro": "后仰旋转花式动作，躯干后仰同时腿部带动旋转。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Raiz 是卡波耶拉中的后仰旋转动作。躯干后仰，腿部引导身体旋转，在空中完成转体后稳定落地。重点观察躯干后仰、腿部引导、空中转体和落地稳定。",
+          "clip": "25_Raiz_MediaPipePose",
+          "gif": "./assets/gif/25_Raiz.gif"
+        }
+      ]
+    },
+    {
+      "key": "queda-de-rins",
+      "name": "Queda de Rins",
+      "summary": "QDR",
+      "intro": "以手、肘和腰侧支撑的地面控制动作，用于过渡和防御。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Queda de Rins 是卡波耶拉中以腰侧支撑的地面控制动作。身体侧向倒下，以一手和腰侧支撑，双腿在空中保持造型。重点观察支撑三角、肩肘稳定和腿部造型。",
+          "clip": "26_Queda_de_rins_MediaPipePose",
+          "gif": "./assets/gif/26_Queda_de_rins.gif"
+        }
+      ]
+    },
+    {
+      "key": "ponte",
+      "name": "Ponte",
+      "summary": "其他花式动作",
+      "intro": "后弯成桥形，是柔韧性和身体控制的基础动作。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Ponte 是卡波耶拉中的桥式动作。身体向后弯曲，以双手和双脚支撑形成拱桥。重点观察肩部打开、髋部上顶和整体稳定性。",
+          "clip": "31_ponte_MediaPipePose",
+          "gif": "./assets/gif/31_ponte.gif"
+        }
+      ]
+    },
+    {
+      "key": "corta-capim",
+      "name": "Corta Capim",
+      "summary": "其他花式动作",
+      "intro": "低位扫腿动作，以腿部扫向对手脚踝。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "基础",
+          "description": "Corta Capim 是卡波耶拉中的割草扫腿。身体降低重心，以腿部扫向对手脚踝位置。重点观察动作入口、腿部扫动轨迹和收尾姿态。",
+          "clip": "47_corta_capim_MediaPipePose",
+          "gif": "./assets/gif/47_corta_capim.gif"
+        }
+      ]
+    },
+    {
+      "key": "role",
+      "name": "Rolê",
+      "summary": "移动",
+      "intro": "Rolê 属于“移动”。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Rolê 的动画演示。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+          "clip": "42_Rolê_MediaPipePose",
+          "gif": "./assets/gif/42_Rolê.gif"
+        }
+      ]
+    },
+    {
+      "key": "negative-role",
+      "name": "Negative Role",
+      "summary": "移动",
+      "intro": "Negative Role 属于“移动”。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Negative Role 的动画演示。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+          "clip": "43_Negative_Role_MediaPipePose",
+          "gif": "./assets/gif/43_Negative_Role.gif"
+        }
+      ]
+    },
+    {
+      "key": "deslocamento-lateral-de-ginga",
+      "name": "Deslocamento Lateral de Ginga",
+      "summary": "移动",
+      "intro": "Deslocamento Lateral de Ginga 属于“移动”。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Deslocamento Lateral de Ginga 的动画演示。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+          "clip": "44_deslocamento_Lateral_de_ginga_MediaPipePose",
+          "gif": "./assets/gif/44_deslocamento_Lateral_de_ginga.gif"
+        }
+      ]
+    },
+    {
+      "key": "finta-de-queixada",
+      "name": "Finta de Queixada",
+      "summary": "移动",
+      "intro": "Finta de Queixada 属于“移动”。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Finta de Queixada 的动画演示。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+          "clip": "45_finta_de_queixada_MediaPipePose",
+          "gif": "./assets/gif/45_finta_de_queixada.gif"
+        }
+      ]
+    },
+    {
+      "key": "passada-para-tras",
+      "name": "Passada para Trás",
+      "summary": "移动",
+      "intro": "Passada para Trás 属于“移动”。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Passada para Trás 的动画演示。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+          "clip": "46_xxxxx_xxxx_xxxx_MediaPipePose",
+          "gif": "./assets/gif/46_Passada_para_Trás.gif"
+        }
+      ]
+    },
+    {
+      "key": "baixa-de-frente",
+      "name": "Baixa De Frente",
+      "summary": "移动",
+      "intro": "Baixa De Frente 属于“移动”。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Baixa De Frente 的动画演示。用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+          "clip": "11_Baixa_De_Frente_MediaPipePose",
+          "gif": "./assets/gif/11_Baixa_De_Frente.gif"
+        }
+      ]
+    },
+    {
+      "key": "au-uma-mao",
+      "name": "Aú uma Mão",
+      "summary": "Au",
+      "intro": "Aú uma Mão 属于“Au”。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Aú uma Mão 的动画演示。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+          "clip": "13_Au_uma_Mão_MediaPipePose",
+          "gif": "./assets/gif/13_Au_uma_Mao.gif"
+        }
+      ]
+    },
+    {
+      "key": "au-sem-mao",
+      "name": "Aú sem Mão",
+      "summary": "Au",
+      "intro": "Aú sem Mão 属于“Au”。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Aú sem Mão 的动画演示。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+          "clip": "14_Au_sem_Mão_MediaPipePose",
+          "gif": "./assets/gif/14_Au_sem_Mao.gif"
+        }
+      ]
+    },
+    {
+      "key": "au-de-costas",
+      "name": "Aú de Costas",
+      "summary": "Au",
+      "intro": "Aú de Costas 属于“Au”。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Aú de Costas 的动画演示。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+          "clip": "15_Au_De_Costas_MediaPipePose",
+          "gif": "./assets/gif/15_Au_De_Costas.gif"
+        }
+      ]
+    },
+    {
+      "key": "au-de-costas-uma-mao",
+      "name": "Aú de Costas uma Mão",
+      "summary": "Au",
+      "intro": "Aú de Costas uma Mão 属于“Au”。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Aú de Costas uma Mão 的动画演示。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+          "clip": "16_Au_de_costas_uma_mao_MediaPipePose",
+          "gif": "./assets/gif/16_Au_de_costas_uma_mao.gif"
+        }
+      ]
+    },
+    {
+      "key": "au-de-cabeca",
+      "name": "Aú de Cabeça",
+      "summary": "Au",
+      "intro": "Aú de Cabeça 属于“Au”。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Aú de Cabeça 的动画演示。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+          "clip": "34_Au_de_Cabeça_MediaPipePose",
+          "gif": "./assets/gif/34_Au_de_Cabeca.gif"
+        }
+      ]
+    },
+    {
+      "key": "au-de-frente",
+      "name": "Aú de Frente",
+      "summary": "Au",
+      "intro": "Aú de Frente 属于“Au”。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Aú de Frente 的动画演示。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+          "clip": "35_Au_de_Frente_MediaPipePose",
+          "gif": "./assets/gif/35_Au_de_Frente.gif"
+        }
+      ]
+    },
+    {
+      "key": "au-batido",
+      "name": "Aú Batido",
+      "summary": "Au",
+      "intro": "Aú Batido 属于“Au”。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Aú Batido 的动画演示。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+          "clip": "40_Au_Batido_MediaPipePose",
+          "gif": "./assets/gif/40_Au_Batido.gif"
+        }
+      ]
+    },
+    {
+      "key": "au-batido-x2",
+      "name": "Aú Batido x2",
+      "summary": "Au",
+      "intro": "Aú Batido x2 属于“Au”。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Aú Batido x2 的动画演示。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+          "clip": "41_Au_Batidox2_MediaPipePose",
+          "gif": "./assets/gif/41_Au_Batido x2.gif"
+        }
+      ]
+    },
+    {
+      "key": "au-trocado",
+      "name": "Aú Trocado",
+      "summary": "Au",
+      "intro": "Aú Trocado 属于“Au”。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Aú Trocado 的动画演示。以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+          "clip": "51_Au_trocado_MediaPipePose",
+          "gif": "./assets/gif/51_Au_trocado.gif"
+        }
+      ]
+    },
+    {
+      "key": "bananeira-de-cabeca",
+      "name": "Bananeira de Cabeça",
+      "summary": "倒立",
+      "intro": "Bananeira de Cabeça 属于“倒立”。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Bananeira de Cabeça 的动画演示。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+          "clip": "33_Bananeira_de_Cabeça_MediaPipePose",
+          "gif": "./assets/gif/33_Bananeira_de_Cabeca.gif"
+        }
+      ]
+    },
+    {
+      "key": "bananeira-to-bananeira-de-cabeca",
+      "name": "Bananeira to Bananeira de Cabeça",
+      "summary": "倒立",
+      "intro": "Bananeira to Bananeira de Cabeça 属于“倒立”。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Bananeira to Bananeira de Cabeça 的动画演示。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+          "clip": "48_Bananeira_to_Bananeira_de_cabeça_MediaPipePose",
+          "gif": "./assets/gif/48_Bananeira_to_Bananeira_de_cabeca.gif"
+        }
+      ]
+    },
+    {
+      "key": "bananeira-de-cabeca-to-bananeira",
+      "name": "Bananeira de Cabeça to Bananeira",
+      "summary": "倒立",
+      "intro": "Bananeira de Cabeça to Bananeira 属于“倒立”。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Bananeira de Cabeça to Bananeira 的动画演示。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+          "clip": "49_Bananeira_de_cabeça_to_bananeira_MediaPipePose",
+          "gif": "./assets/gif/49_Bananeira_de_cabeca_to_bananeira.gif"
+        }
+      ]
+    },
+    {
+      "key": "bananeira-queda-de-rins",
+      "name": "Bananeira Queda de Rins",
+      "summary": "倒立",
+      "intro": "Bananeira Queda de Rins 属于“倒立”。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Bananeira Queda de Rins 的动画演示。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+          "clip": "50_Bananeira_queda_de_rins_MediaPipePose",
+          "gif": "./assets/gif/50_Bananeira_queda_de_rins.gif"
+        }
+      ]
+    },
+    {
+      "key": "bananeira-tesourado",
+      "name": "Bananeira Tesourado",
+      "summary": "倒立",
+      "intro": "Bananeira Tesourado 属于“倒立”。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Bananeira Tesourado 的动画演示。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+          "clip": "52_Bananeira_Tesourado_MediaPipePose",
+          "gif": "./assets/gif/52_Bananeira_Tesourado.gif"
+        }
+      ]
+    },
+    {
+      "key": "bananeira-pulando",
+      "name": "Bananeira pulando",
+      "summary": "倒立",
+      "intro": "Bananeira pulando 属于“倒立”。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Bananeira pulando 的动画演示。以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+          "clip": "54_Bananeira_pulando_MediaPipePose",
+          "gif": "./assets/gif/54_Bananeira_pulando.gif"
+        }
+      ]
+    },
+    {
+      "key": "armada-dupla",
+      "name": "Armada Dupla",
+      "summary": "踢技 · armada",
+      "intro": "Armada Dupla 属于“踢技 · armada”。旋转踢类动作，重点观察转身视线、支撑腿轴心、髋部带动和踢击弧线。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Armada Dupla 的动画演示。旋转踢类动作，重点观察转身视线、支撑腿轴心、髋部带动和踢击弧线。",
+          "clip": "85_armada_dupla_MediaPipePose",
+          "gif": "./assets/gif/85_armada_dupla.gif"
+        }
+      ]
+    },
+    {
+      "key": "armada-pulada",
+      "name": "Armada Pulada",
+      "summary": "踢技 · armada",
+      "intro": "Armada Pulada 属于“踢技 · armada”。旋转踢类动作，重点观察转身视线、支撑腿轴心、髋部带动和踢击弧线。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Armada Pulada 的动画演示。旋转踢类动作，重点观察转身视线、支撑腿轴心、髋部带动和踢击弧线。",
+          "clip": "90_aramada_pulada_MediaPipePose",
+          "gif": "./assets/gif/90_aramada_pulada.gif"
+        }
+      ]
+    },
+    {
+      "key": "meia-lua-solta",
+      "name": "Meia Lua Solta",
+      "summary": "踢技 · meia_lua",
+      "intro": "Meia Lua Solta 属于“踢技 · meia_lua”。半月形腿法，重点观察腿部画弧、躯干倾斜、手部保护和踢击后的回收。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Meia Lua Solta 的动画演示。半月形腿法，重点观察腿部画弧、躯干倾斜、手部保护和踢击后的回收。",
+          "clip": "91_meia_lua_solta_MediaPipePose",
+          "gif": "./assets/gif/91_meia_lua_solta.gif"
+        }
+      ]
+    },
+    {
+      "key": "meia-lua-folha",
+      "name": "Meia Lua Folha",
+      "summary": "踢技 · meia_lua",
+      "intro": "Meia Lua Folha 属于“踢技 · meia_lua”。半月形腿法，重点观察腿部画弧、躯干倾斜、手部保护和踢击后的回收。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Meia Lua Folha 的动画演示。半月形腿法，重点观察腿部画弧、躯干倾斜、手部保护和踢击后的回收。",
+          "clip": "92_meia_lua_folha_MediaPipePose",
+          "gif": "./assets/gif/92_meia_lua_folha.gif"
+        }
+      ]
+    },
+    {
+      "key": "bencao",
+      "name": "Bênção",
+      "summary": "踢技 · Misc.",
+      "intro": "Bênção 属于“踢技 · Misc.”。独立腿法和打击腿法，重点观察起腿路线、打击面、身体保护和节奏变化。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Bênção 的动画演示。独立腿法和打击腿法，重点观察起腿路线、打击面、身体保护和节奏变化。",
+          "clip": "18_Bênção_MediaPipePose",
+          "gif": "./assets/gif/18_Bencao.gif"
+        }
+      ]
+    },
+    {
+      "key": "parafuso-para-tras",
+      "name": "Parafuso para Trás",
+      "summary": "踢技 · Misc.",
+      "intro": "Parafuso para Trás 属于“踢技 · Misc.”。独立腿法和打击腿法，重点观察起腿路线、打击面、身体保护和节奏变化。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Parafuso para Trás 的动画演示。独立腿法和打击腿法，重点观察起腿路线、打击面、身体保护和节奏变化。",
+          "clip": "38_parafuso_para_trás_MediaPipePose",
+          "gif": "./assets/gif/38_parafuso_para_trás.gif"
+        }
+      ]
+    },
+    {
+      "key": "parafuseta",
+      "name": "Parafuseta",
+      "summary": "踢技 · Misc.",
+      "intro": "Parafuseta 属于“踢技 · Misc.”。独立腿法和打击腿法，重点观察起腿路线、打击面、身体保护和节奏变化。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Parafuseta 的动画演示。独立腿法和打击腿法，重点观察起腿路线、打击面、身体保护和节奏变化。",
+          "clip": "53_parafuseta_MediaPipePose",
+          "gif": "./assets/gif/53_parafuseta.gif"
+        }
+      ]
+    },
+    {
+      "key": "chapeu-de-couro",
+      "name": "Chapéu de Couro",
+      "summary": "踢技 · Misc.",
+      "intro": "Chapéu de Couro 属于“踢技 · Misc.”。独立腿法和打击腿法，重点观察起腿路线、打击面、身体保护和节奏变化。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Chapéu de Couro 的动画演示。独立腿法和打击腿法，重点观察起腿路线、打击面、身体保护和节奏变化。",
+          "clip": "93_Chapeu_de_Couro_MediaPipePose",
+          "gif": "./assets/gif/93_Chapeu_de_Couro.gif"
+        }
+      ]
+    },
+    {
+      "key": "armada-meialua-armada",
+      "name": "Armada Meia Lua Armada",
+      "summary": "踢技 · Double Kick",
+      "intro": "Armada Meia Lua Armada 属于“踢技 · Double Kick”。连续或组合踢法，重点观察第一脚后的重心保留、第二脚启动和两段动作的节奏连接。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Armada Meia Lua Armada 的动画演示。连续或组合踢法，重点观察第一脚后的重心保留、第二脚启动和两段动作的节奏连接。",
+          "clip": "64_Armada_Meialua_Armada_MediaPipePose",
+          "gif": "./assets/gif/64_Armada_Meialua_Armada.gif"
+        }
+      ]
+    },
+    {
+      "key": "queixada-meialua-presa",
+      "name": "Queixada Meia Lua Presa",
+      "summary": "踢技 · Double Kick",
+      "intro": "Queixada Meia Lua Presa 属于“踢技 · Double Kick”。连续或组合踢法，重点观察第一脚后的重心保留、第二脚启动和两段动作的节奏连接。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Queixada Meia Lua Presa 的动画演示。连续或组合踢法，重点观察第一脚后的重心保留、第二脚启动和两段动作的节奏连接。",
+          "clip": "65_Queixada_Meialua_Presa_MediaPipePose",
+          "gif": "./assets/gif/65_Queixada_Meialua_Presa.gif"
+        }
+      ]
+    },
+    {
+      "key": "meia-lua-de-frente-armada",
+      "name": "Meia Lua de Frente Armada",
+      "summary": "踢技 · Double Kick",
+      "intro": "Meia Lua de Frente Armada 属于“踢技 · Double Kick”。连续或组合踢法，重点观察第一脚后的重心保留、第二脚启动和两段动作的节奏连接。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Meia Lua de Frente Armada 的动画演示。连续或组合踢法，重点观察第一脚后的重心保留、第二脚启动和两段动作的节奏连接。",
+          "clip": "66_Meia_lua_de_frente_armada_MediaPipePose",
+          "gif": "./assets/gif/66_Meia_lua_de_frente_armada.gif"
+        }
+      ]
+    },
+    {
+      "key": "meia-lua-de-frente-meia-lua-presa",
+      "name": "Meia Lua de Frente Meia Lua Presa",
+      "summary": "踢技 · Double Kick",
+      "intro": "Meia Lua de Frente Meia Lua Presa 属于“踢技 · Double Kick”。连续或组合踢法，重点观察第一脚后的重心保留、第二脚启动和两段动作的节奏连接。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Meia Lua de Frente Meia Lua Presa 的动画演示。连续或组合踢法，重点观察第一脚后的重心保留、第二脚启动和两段动作的节奏连接。",
+          "clip": "67_Meia_lua_de_frente_Meia_lua_Presa_MediaPipePose",
+          "gif": "./assets/gif/67_Meia_lua_de_frente_Meia_lua_Presa.gif"
+        }
+      ]
+    },
+    {
+      "key": "parafuso-meia-lua-de-compasso",
+      "name": "Parafuso Meia Lua de Compasso",
+      "summary": "踢技 · Double Kick",
+      "intro": "Parafuso Meia Lua de Compasso 属于“踢技 · Double Kick”。连续或组合踢法，重点观察第一脚后的重心保留、第二脚启动和两段动作的节奏连接。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Parafuso Meia Lua de Compasso 的动画演示。连续或组合踢法，重点观察第一脚后的重心保留、第二脚启动和两段动作的节奏连接。",
+          "clip": "71_parafuso_Meia_lua_de_compasso_MediaPipePose",
+          "gif": "./assets/gif/71_parafuso_Meia_lua_de_compasso.gif"
+        }
+      ]
+    },
+    {
+      "key": "macaco-mola",
+      "name": "Macaco Mola",
+      "summary": "Macaco",
+      "intro": "Macaco Mola 属于“Macaco”。向后翻腾和桥式起跳类动作，重点观察髋部顶起、肩背打开、手脚落点和安全落地。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Macaco Mola 的动画演示。向后翻腾和桥式起跳类动作，重点观察髋部顶起、肩背打开、手脚落点和安全落地。",
+          "clip": "70_Macaco_mola_MediaPipePose",
+          "gif": "./assets/gif/70_Macaco_mola.gif"
+        }
+      ]
+    },
+    {
+      "key": "macaco-de-frente",
+      "name": "Macaco de Frente",
+      "summary": "Macaco",
+      "intro": "Macaco de Frente 属于“Macaco”。向后翻腾和桥式起跳类动作，重点观察髋部顶起、肩背打开、手脚落点和安全落地。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Macaco de Frente 的动画演示。向后翻腾和桥式起跳类动作，重点观察髋部顶起、肩背打开、手脚落点和安全落地。",
+          "clip": "89_macaco_de_frente_MediaPipePose",
+          "gif": "./assets/gif/89_macaco_de_frente.gif"
+        }
+      ]
+    },
+    {
+      "key": "raiz-continuo",
+      "name": "连续 Raiz",
+      "summary": "Raiz",
+      "intro": "连续 Raiz 属于“Raiz”。后仰旋转类花式动作，重点观察躯干后仰、腿部引导、空中转体和落地稳定。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "连续 Raiz 的动画演示。后仰旋转类花式动作，重点观察躯干后仰、腿部引导、空中转体和落地稳定。",
+          "clip": "84_连续raiz_MediaPipePose",
+          "gif": "./assets/gif/84_连续raiz.gif"
+        }
+      ]
+    },
+    {
+      "key": "raiz-uma-perna",
+      "name": "单脚 Raiz",
+      "summary": "Raiz",
+      "intro": "单脚 Raiz 属于“Raiz”。后仰旋转类花式动作，重点观察躯干后仰、腿部引导、空中转体和落地稳定。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "单脚 Raiz 的动画演示。后仰旋转类花式动作，重点观察躯干后仰、腿部引导、空中转体和落地稳定。",
+          "clip": "87_单脚raiz_MediaPipePose",
+          "gif": "./assets/gif/87_单脚raiz.gif"
+        }
+      ]
+    },
+    {
+      "key": "raiz-helicoptero",
+      "name": "Raiz Helicóptero",
+      "summary": "Raiz",
+      "intro": "Raiz Helicóptero 属于“Raiz”。后仰旋转类花式动作，重点观察躯干后仰、腿部引导、空中转体和落地稳定。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Raiz Helicóptero 的动画演示。后仰旋转类花式动作，重点观察躯干后仰、腿部引导、空中转体和落地稳定。",
+          "clip": "88_raiz_helicóptero_MediaPipePose",
+          "gif": "./assets/gif/88_raiz_helicóptero.gif"
+        }
+      ]
+    },
+    {
+      "key": "au-queda-de-rins",
+      "name": "Au Queda de Rins",
+      "summary": "QDR",
+      "intro": "Au Queda de Rins 属于“QDR”。以手、肘或腰侧支撑的地面控制动作，重点观察支撑三角、肩肘稳定和腿部造型。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Au Queda de Rins 的动画演示。以手、肘或腰侧支撑的地面控制动作，重点观察支撑三角、肩肘稳定和腿部造型。",
+          "clip": "27_Au_queda_de_rins_MediaPipePose",
+          "gif": "./assets/gif/27_Au_queda_de_rins.gif"
+        }
+      ]
+    },
+    {
+      "key": "meia-lua-queda-de-rins",
+      "name": "Meia Lua Queda de Rins",
+      "summary": "QDR",
+      "intro": "Meia Lua Queda de Rins 属于“QDR”。以手、肘或腰侧支撑的地面控制动作，重点观察支撑三角、肩肘稳定和腿部造型。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Meia Lua Queda de Rins 的动画演示。以手、肘或腰侧支撑的地面控制动作，重点观察支撑三角、肩肘稳定和腿部造型。",
+          "clip": "28_meia_lua_queda_de_rins_MediaPipePose",
+          "gif": "./assets/gif/28_meia_lua_queda_de_rins.gif"
+        }
+      ]
+    },
+    {
+      "key": "macaco-queda-de-rins",
+      "name": "Macaco Queda de Rins",
+      "summary": "QDR",
+      "intro": "Macaco Queda de Rins 属于“QDR”。以手、肘或腰侧支撑的地面控制动作，重点观察支撑三角、肩肘稳定和腿部造型。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Macaco Queda de Rins 的动画演示。以手、肘或腰侧支撑的地面控制动作，重点观察支撑三角、肩肘稳定和腿部造型。",
+          "clip": "29_macaco_queda_de_rins_MediaPipePose",
+          "gif": "./assets/gif/29_macaco_queda_de_rins.gif"
+        }
+      ]
+    },
+    {
+      "key": "queda-de-rins-com-ponte",
+      "name": "Queda de Rins com Ponte",
+      "summary": "QDR",
+      "intro": "Queda de Rins com Ponte 属于“QDR”。以手、肘或腰侧支撑的地面控制动作，重点观察支撑三角、肩肘稳定和腿部造型。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Queda de Rins com Ponte 的动画演示。以手、肘或腰侧支撑的地面控制动作，重点观察支撑三角、肩肘稳定和腿部造型。",
+          "clip": "30_queda_de_rins_com_ponte_MediaPipePose",
+          "gif": "./assets/gif/30_queda_de_rins_com_ponte.gif"
+        }
+      ]
+    },
+    {
+      "key": "reversao",
+      "name": "Reversão",
+      "summary": "其他花式动作",
+      "intro": "Reversão 属于“其他花式动作”。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Reversão 的动画演示。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+          "clip": "36_reversão_MediaPipePose",
+          "gif": "./assets/gif/36_reversao.gif"
+        }
+      ]
+    },
+    {
+      "key": "helicoptero",
+      "name": "Helicóptero",
+      "summary": "其他花式动作",
+      "intro": "Helicóptero 属于“其他花式动作”。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Helicóptero 的动画演示。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+          "clip": "37_helicóptero_MediaPipePose",
+          "gif": "./assets/gif/37_helicóptero.gif"
+        }
+      ]
+    },
+    {
+      "key": "s-dobrado",
+      "name": "S-Dobrado",
+      "summary": "其他花式动作",
+      "intro": "S-Dobrado 属于“其他花式动作”。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "S-Dobrado 的动画演示。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+          "clip": "39_S-Dobrado_MediaPipePose",
+          "gif": "./assets/gif/39_S-Dobrado.gif"
+        }
+      ]
+    },
+    {
+      "key": "escorpiao",
+      "name": "Escorpião",
+      "summary": "其他花式动作",
+      "intro": "Escorpião 属于“其他花式动作”。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Escorpião 的动画演示。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+          "clip": "55_escorpião_MediaPipePose",
+          "gif": "./assets/gif/55_escorpiao.gif"
+        }
+      ]
+    },
+    {
+      "key": "piao-de-mao",
+      "name": "Pião de Mão",
+      "summary": "其他花式动作",
+      "intro": "Pião de Mão 属于“其他花式动作”。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Pião de Mão 的动画演示。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+          "clip": "56_Pião_de_Mão_MediaPipePose",
+          "gif": "./assets/gif/56_Piao_de_Mao.gif"
+        }
+      ]
+    },
+    {
+      "key": "salto-mortal",
+      "name": "Salto Mortal",
+      "summary": "其他花式动作",
+      "intro": "Salto Mortal 属于“其他花式动作”。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Salto Mortal 的动画演示。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+          "clip": "60_salto_mortal_MediaPipePose",
+          "gif": "./assets/gif/60_salto_mortal.gif"
+        }
+      ]
+    },
+    {
+      "key": "au-mortal",
+      "name": "Aú Mortal",
+      "summary": "其他花式动作",
+      "intro": "Aú Mortal 属于“其他花式动作”。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Aú Mortal 的动画演示。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+          "clip": "61_Au_mortal_MediaPipePose",
+          "gif": "./assets/gif/61_Au_mortal.gif"
+        }
+      ]
+    },
+    {
+      "key": "gato",
+      "name": "Gato",
+      "summary": "其他花式动作",
+      "intro": "Gato 属于“其他花式动作”。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Gato 的动画演示。桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+          "clip": "62_Gato_MediaPipePose",
+          "gif": "./assets/gif/62_Gato.gif"
+        }
+      ]
+    },
+    {
+      "key": "rasteira",
+      "name": "Rasteira",
+      "summary": "打击技和摔跤",
+      "intro": "Rasteira 属于“打击技和摔跤”。扫、摔、头击、手击和肘击等近身技术，重点观察进入角度、发力方向和破坏平衡的路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Rasteira 的动画演示。扫、摔、头击、手击和肘击等近身技术，重点观察进入角度、发力方向和破坏平衡的路径。",
+          "clip": "22_rasteira_MediaPipePose",
+          "gif": "./assets/gif/22_rasteira.gif"
+        }
+      ]
+    },
+    {
+      "key": "vingativa",
+      "name": "Vingativa",
+      "summary": "打击技和摔跤",
+      "intro": "Vingativa 属于“打击技和摔跤”。扫、摔、头击、手击和肘击等近身技术，重点观察进入角度、发力方向和破坏平衡的路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Vingativa 的动画演示。扫、摔、头击、手击和肘击等近身技术，重点观察进入角度、发力方向和破坏平衡的路径。",
+          "clip": "23_Vingativa_MediaPipePose",
+          "gif": "./assets/gif/23_Vingativa.gif"
+        }
+      ]
+    },
+    {
+      "key": "cabecada",
+      "name": "Cabeçada",
+      "summary": "打击技和摔跤",
+      "intro": "Cabeçada 属于“打击技和摔跤”。扫、摔、头击、手击和肘击等近身技术，重点观察进入角度、发力方向和破坏平衡的路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Cabeçada 的动画演示。扫、摔、头击、手击和肘击等近身技术，重点观察进入角度、发力方向和破坏平衡的路径。",
+          "clip": "57_cabeçada_MediaPipePose",
+          "gif": "./assets/gif/57_cabecada.gif"
+        }
+      ]
+    },
+    {
+      "key": "galopante",
+      "name": "Galopante",
+      "summary": "打击技和摔跤",
+      "intro": "Galopante 属于“打击技和摔跤”。扫、摔、头击、手击和肘击等近身技术，重点观察进入角度、发力方向和破坏平衡的路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Galopante 的动画演示。扫、摔、头击、手击和肘击等近身技术，重点观察进入角度、发力方向和破坏平衡的路径。",
+          "clip": "58_galopante_MediaPipePose",
+          "gif": "./assets/gif/58_galopante.gif"
+        }
+      ]
+    },
+    {
+      "key": "cotovelada",
+      "name": "Cotovelada",
+      "summary": "打击技和摔跤",
+      "intro": "Cotovelada 属于“打击技和摔跤”。扫、摔、头击、手击和肘击等近身技术，重点观察进入角度、发力方向和破坏平衡的路径。",
+      "variants": [
+        {
+          "key": "base",
+          "name": "演示",
+          "description": "Cotovelada 的动画演示。扫、摔、头击、手击和肘击等近身技术，重点观察进入角度、发力方向和破坏平衡的路径。",
+          "clip": "59_Cotovelada_MediaPipePose",
+          "gif": "./assets/gif/59_Cotovelada.gif"
+        }
+      ]
+    }
+  ],
+  "actionNameZh": {
+    "ginga": "摇摆步",
+    "role": "低位转身",
+    "negative-role": "负式转身",
+    "deslocamento-lateral-de-ginga": "Ginga 横向移动",
+    "finta-de-queixada": "Queixada 假动作",
+    "passada-para-tras": "后撤步",
+    "esquiva": "闪避",
+    "esquiva-lateral": "侧向闪避",
+    "cocorinha": "蹲姿闪避",
+    "baixa": "低位折身闪避",
+    "baixa-de-frente": "前向低位闪避",
+    "au": "侧手翻",
+    "au-uma-mao": "单手侧手翻",
+    "au-sem-mao": "无手侧翻",
+    "au-de-costas": "背向侧手翻",
+    "au-de-costas-uma-mao": "单手背向侧手翻",
+    "au-de-cabeca": "头支撑侧翻",
+    "au-de-frente": "前向侧手翻",
+    "au-batido": "击打式侧手翻",
+    "au-batido-x2": "连续击打式侧手翻",
+    "au-trocado": "换向侧手翻",
+    "bananeira": "手倒立",
+    "bananeira-de-cabeca": "头倒立",
+    "bananeira-to-bananeira-de-cabeca": "手倒立转头倒立",
+    "bananeira-de-cabeca-to-bananeira": "头倒立转手倒立",
+    "bananeira-queda-de-rins": "手倒立转肾跌",
+    "bananeira-tesourado": "倒立剪腿",
+    "bananeira-pulando": "跳跃倒立",
+    "armada": "回旋踢",
+    "armada-dupla": "双回旋踢",
+    "armada-pulada": "跳跃回旋踢",
+    "meia-lua-frente": "前半月踢",
+    "meia-lua-compasso": "罗盘半月踢",
+    "meia-lua-presa": "锁定半月踢",
+    "meia-lua-solta": "腾空半月踢",
+    "meia-lua-folha": "叶形半月踢",
+    "queixada": "下颌踢",
+    "parafuso": "螺旋踢",
+    "bencao": "祝福前踢",
+    "martelo": "锤踢",
+    "chapa": "推踢",
+    "gancho": "勾踢",
+    "parafuso-para-tras": "后向螺旋踢",
+    "parafuseta": "小螺旋踢",
+    "chapeu-de-couro": "皮帽踢",
+    "armada-meialua-armada": "回旋踢-半月踢-回旋踢",
+    "queixada-meialua-presa": "下颌踢接锁定半月踢",
+    "meia-lua-de-frente-armada": "前半月踢接回旋踢",
+    "meia-lua-de-frente-meia-lua-presa": "前半月踢接锁定半月踢",
+    "parafuso-meia-lua-de-compasso": "螺旋踢接罗盘半月踢",
+    "macaco": "后桥翻",
+    "macaco-mola": "弹簧后桥翻",
+    "macaco-de-frente": "前向 Macaco",
+    "raiz": "Raiz 旋翻",
+    "raiz-continuo": "连续 Raiz",
+    "raiz-uma-perna": "单脚 Raiz",
+    "raiz-helicoptero": "直升机 Raiz",
+    "queda-de-rins": "肾跌",
+    "au-queda-de-rins": "侧手翻接肾跌",
+    "meia-lua-queda-de-rins": "半月踢接肾跌",
+    "macaco-queda-de-rins": "Macaco 接肾跌",
+    "queda-de-rins-com-ponte": "肾跌接桥",
+    "ponte": "桥",
+    "reversao": "反转翻",
+    "helicoptero": "直升机旋转",
+    "s-dobrado": "S 形折叠",
+    "corta-capim": "割草扫腿",
+    "escorpiao": "蝎式",
+    "piao-de-mao": "手旋",
+    "salto-mortal": "空翻",
+    "au-mortal": "侧手翻空翻",
+    "gato": "猫式翻",
+    "rasteira": "扫腿",
+    "vingativa": "复仇摔",
+    "cabecada": "头击",
+    "galopante": "掌击",
+    "cotovelada": "肘击"
+  },
+  "prototypeActionKeys": [
+    "ginga",
+    "role",
+    "esquiva",
+    "au",
+    "bananeira",
+    "armada",
+    "meia-lua-frente",
+    "meia-lua-compasso",
+    "queixada",
+    "parafuso",
+    "bencao",
+    "martelo",
+    "chapa",
+    "gancho",
+    "macaco",
+    "raiz",
+    "queda-de-rins",
+    "ponte",
+    "reversao",
+    "helicoptero",
+    "corta-capim",
+    "rasteira",
+    "vingativa",
+    "cabecada",
+    "galopante",
+    "cotovelada"
+  ],
+  "categoryDescriptions": {
+    "移动": "用于调整距离、角度与节奏的移动和过渡动作，重点观察重心切换、步伐路径和回到 Ginga 的连接。",
+    "Au": "以手支撑的侧翻和倒转类动作，重点观察手落点、髋部打开、腿线和落地后的朝向控制。",
+    "倒立": "以手、头或上肢支撑的倒立控制动作，重点观察支撑稳定性、核心收紧和上下转换路径。",
+    "踢技 · armada": "旋转踢类动作，重点观察转身视线、支撑腿轴心、髋部带动和踢击弧线。",
+    "踢技 · meia_lua": "半月形腿法，重点观察腿部画弧、躯干倾斜、手部保护和踢击后的回收。",
+    "踢技 · Misc.": "独立腿法和打击腿法，重点观察起腿路线、打击面、身体保护和节奏变化。",
+    "踢技 · Double Kick": "连续或组合踢法，重点观察第一脚后的重心保留、第二脚启动和两段动作的节奏连接。",
+    "Macaco": "向后翻腾和桥式起跳类动作，重点观察髋部顶起、肩背打开、手脚落点和安全落地。",
+    "Raiz": "后仰旋转类花式动作，重点观察躯干后仰、腿部引导、空中转体和落地稳定。",
+    "QDR": "以手、肘或腰侧支撑的地面控制动作，重点观察支撑三角、肩肘稳定和腿部造型。",
+    "其他花式动作": "桥、翻腾、旋转和地面花式动作，重点观察动作入口、空中或地面控制以及收尾姿态。",
+    "打击技和摔跤": "扫、摔、头击、手击和肘击等近身技术，重点观察进入角度、发力方向和破坏平衡的路径。"
+  },
+  "actionCategoryFilters": [
+    [
+      "all",
+      "全部分类"
+    ],
+    [
+      "移动",
+      "移动"
+    ],
+    [
+      "Au",
+      "Au"
+    ],
+    [
+      "倒立",
+      "倒立"
+    ],
+    [
+      "踢技",
+      "踢技"
+    ],
+    [
+      "Macaco",
+      "Macaco"
+    ],
+    [
+      "Raiz",
+      "Raiz"
+    ],
+    [
+      "QDR",
+      "QDR"
+    ],
+    [
+      "其他花式动作",
+      "其他花式"
+    ],
+    [
+      "打击技和摔跤",
+      "打击/摔跤"
+    ]
+  ],
+  "actionFormFilters": [
+    [
+      "all",
+      "全部"
+    ],
+    [
+      "prototype",
+      "原型"
+    ],
+    [
+      "variant",
+      "变体"
+    ]
+  ],
+  "placeholderActionSpecs": [
+    {
+      "key": "role",
+      "code": "42_Rolê",
+      "name": "Rolê",
+      "category": "移动"
+    },
+    {
+      "key": "negative-role",
+      "code": "43_Negative_Role",
+      "name": "Negative Role",
+      "category": "移动"
+    },
+    {
+      "key": "deslocamento-lateral-de-ginga",
+      "code": "44_deslocamento_Lateral_de_ginga",
+      "name": "Deslocamento Lateral de Ginga",
+      "category": "移动"
+    },
+    {
+      "key": "finta-de-queixada",
+      "code": "45_finta_de_queixada",
+      "name": "Finta de Queixada",
+      "category": "移动"
+    },
+    {
+      "key": "passada-para-tras",
+      "code": "46_Passada_para_Trás",
+      "name": "Passada para Trás",
+      "category": "移动"
+    },
+    {
+      "key": "baixa-de-frente",
+      "code": "11_Baixa_De_Frente",
+      "name": "Baixa De Frente",
+      "category": "移动"
+    },
+    {
+      "key": "au-uma-mao",
+      "code": "13_Au_uma_Mao",
+      "name": "Aú uma Mão",
+      "category": "Au"
+    },
+    {
+      "key": "au-sem-mao",
+      "code": "14_Au_sem_Mao",
+      "name": "Aú sem Mão",
+      "category": "Au"
+    },
+    {
+      "key": "au-de-costas",
+      "code": "15_Au_De_Costas",
+      "name": "Aú de Costas",
+      "category": "Au"
+    },
+    {
+      "key": "au-de-costas-uma-mao",
+      "code": "16_Au_de_costas_uma_mao",
+      "name": "Aú de Costas uma Mão",
+      "category": "Au"
+    },
+    {
+      "key": "au-de-cabeca",
+      "code": "34_Au_de_Cabeca",
+      "name": "Aú de Cabeça",
+      "category": "Au"
+    },
+    {
+      "key": "au-de-frente",
+      "code": "35_Au_de_Frente",
+      "name": "Aú de Frente",
+      "category": "Au"
+    },
+    {
+      "key": "au-batido",
+      "code": "40_Au_Batido",
+      "name": "Aú Batido",
+      "category": "Au"
+    },
+    {
+      "key": "au-batido-x2",
+      "code": "41_Au_Batido x2",
+      "name": "Aú Batido x2",
+      "category": "Au"
+    },
+    {
+      "key": "au-trocado",
+      "code": "51_Au_trocado",
+      "name": "Aú Trocado",
+      "category": "Au"
+    },
+    {
+      "key": "bananeira-de-cabeca",
+      "code": "33_Bananeira_de_Cabeca",
+      "name": "Bananeira de Cabeça",
+      "category": "倒立"
+    },
+    {
+      "key": "bananeira-to-bananeira-de-cabeca",
+      "code": "48_Bananeira_to_Bananeira_de_cabeca",
+      "name": "Bananeira to Bananeira de Cabeça",
+      "category": "倒立"
+    },
+    {
+      "key": "bananeira-de-cabeca-to-bananeira",
+      "code": "49_Bananeira_de_cabeca_to_bananeira",
+      "name": "Bananeira de Cabeça to Bananeira",
+      "category": "倒立"
+    },
+    {
+      "key": "bananeira-queda-de-rins",
+      "code": "50_Bananeira_queda_de_rins",
+      "name": "Bananeira Queda de Rins",
+      "category": "倒立"
+    },
+    {
+      "key": "bananeira-tesourado",
+      "code": "52_Bananeira_Tesourado",
+      "name": "Bananeira Tesourado",
+      "category": "倒立"
+    },
+    {
+      "key": "bananeira-pulando",
+      "code": "54_Bananeira_pulando",
+      "name": "Bananeira pulando",
+      "category": "倒立"
+    },
+    {
+      "key": "armada-dupla",
+      "code": "85_armada_dupla",
+      "name": "Armada Dupla",
+      "category": "踢技",
+      "group": "armada"
+    },
+    {
+      "key": "armada-pulada",
+      "code": "90_aramada_pulada",
+      "name": "Armada Pulada",
+      "category": "踢技",
+      "group": "armada"
+    },
+    {
+      "key": "meia-lua-solta",
+      "code": "91_meia_lua_solta",
+      "name": "Meia Lua Solta",
+      "category": "踢技",
+      "group": "meia_lua"
+    },
+    {
+      "key": "meia-lua-folha",
+      "code": "92_meia_lua_folha",
+      "name": "Meia Lua Folha",
+      "category": "踢技",
+      "group": "meia_lua"
+    },
+    {
+      "key": "bencao",
+      "code": "18_Bencao",
+      "name": "Bênção",
+      "category": "踢技",
+      "group": "Misc."
+    },
+    {
+      "key": "parafuso-para-tras",
+      "code": "38_parafuso_para_trás",
+      "name": "Parafuso para Trás",
+      "category": "踢技",
+      "group": "Misc."
+    },
+    {
+      "key": "parafuseta",
+      "code": "53_parafuseta",
+      "name": "Parafuseta",
+      "category": "踢技",
+      "group": "Misc."
+    },
+    {
+      "key": "chapeu-de-couro",
+      "code": "93_Chapeu_de_Couro",
+      "name": "Chapéu de Couro",
+      "category": "踢技",
+      "group": "Misc."
+    },
+    {
+      "key": "armada-meialua-armada",
+      "code": "64_Armada_Meialua_Armada",
+      "name": "Armada Meia Lua Armada",
+      "category": "踢技",
+      "group": "Double Kick"
+    },
+    {
+      "key": "queixada-meialua-presa",
+      "code": "65_Queixada_Meialua_Presa",
+      "name": "Queixada Meia Lua Presa",
+      "category": "踢技",
+      "group": "Double Kick"
+    },
+    {
+      "key": "meia-lua-de-frente-armada",
+      "code": "66_Meia_lua_de_frente_armada",
+      "name": "Meia Lua de Frente Armada",
+      "category": "踢技",
+      "group": "Double Kick"
+    },
+    {
+      "key": "meia-lua-de-frente-meia-lua-presa",
+      "code": "67_Meia_lua_de_frente_Meia_lua_Presa",
+      "name": "Meia Lua de Frente Meia Lua Presa",
+      "category": "踢技",
+      "group": "Double Kick"
+    },
+    {
+      "key": "parafuso-meia-lua-de-compasso",
+      "code": "71_parafuso_Meia_lua_de_compasso",
+      "name": "Parafuso Meia Lua de Compasso",
+      "category": "踢技",
+      "group": "Double Kick"
+    },
+    {
+      "key": "macaco-mola",
+      "code": "70_Macaco_mola",
+      "name": "Macaco Mola",
+      "category": "Macaco"
+    },
+    {
+      "key": "macaco-de-frente",
+      "code": "89_macaco_de_frente",
+      "name": "Macaco de Frente",
+      "category": "Macaco"
+    },
+    {
+      "key": "raiz-continuo",
+      "code": "84_连续raiz",
+      "name": "连续 Raiz",
+      "category": "Raiz"
+    },
+    {
+      "key": "raiz-uma-perna",
+      "code": "87_单脚raiz",
+      "name": "单脚 Raiz",
+      "category": "Raiz"
+    },
+    {
+      "key": "raiz-helicoptero",
+      "code": "88_raiz_helicóptero",
+      "name": "Raiz Helicóptero",
+      "category": "Raiz"
+    },
+    {
+      "key": "au-queda-de-rins",
+      "code": "27_Au_queda_de_rins",
+      "name": "Au Queda de Rins",
+      "category": "QDR"
+    },
+    {
+      "key": "meia-lua-queda-de-rins",
+      "code": "28_meia_lua_queda_de_rins",
+      "name": "Meia Lua Queda de Rins",
+      "category": "QDR"
+    },
+    {
+      "key": "macaco-queda-de-rins",
+      "code": "29_macaco_queda_de_rins",
+      "name": "Macaco Queda de Rins",
+      "category": "QDR"
+    },
+    {
+      "key": "queda-de-rins-com-ponte",
+      "code": "30_queda_de_rins_com_ponte",
+      "name": "Queda de Rins com Ponte",
+      "category": "QDR"
+    },
+    {
+      "key": "reversao",
+      "code": "36_reversao",
+      "name": "Reversão",
+      "category": "其他花式动作"
+    },
+    {
+      "key": "helicoptero",
+      "code": "37_helicóptero",
+      "name": "Helicóptero",
+      "category": "其他花式动作"
+    },
+    {
+      "key": "s-dobrado",
+      "code": "39_S-Dobrado",
+      "name": "S-Dobrado",
+      "category": "其他花式动作"
+    },
+    {
+      "key": "escorpiao",
+      "code": "55_escorpiao",
+      "name": "Escorpião",
+      "category": "其他花式动作"
+    },
+    {
+      "key": "piao-de-mao",
+      "code": "56_Piao_de_Mao",
+      "name": "Pião de Mão",
+      "category": "其他花式动作"
+    },
+    {
+      "key": "salto-mortal",
+      "code": "60_salto_mortal",
+      "name": "Salto Mortal",
+      "category": "其他花式动作"
+    },
+    {
+      "key": "au-mortal",
+      "code": "61_Au_mortal",
+      "name": "Aú Mortal",
+      "category": "其他花式动作"
+    },
+    {
+      "key": "gato",
+      "code": "62_Gato",
+      "name": "Gato",
+      "category": "其他花式动作"
+    },
+    {
+      "key": "rasteira",
+      "code": "22_rasteira",
+      "name": "Rasteira",
+      "category": "打击技和摔跤"
+    },
+    {
+      "key": "vingativa",
+      "code": "23_Vingativa",
+      "name": "Vingativa",
+      "category": "打击技和摔跤"
+    },
+    {
+      "key": "cabecada",
+      "code": "57_cabecada",
+      "name": "Cabeçada",
+      "category": "打击技和摔跤"
+    },
+    {
+      "key": "galopante",
+      "code": "58_galopante",
+      "name": "Galopante",
+      "category": "打击技和摔跤"
+    },
+    {
+      "key": "cotovelada",
+      "code": "59_Cotovelada",
+      "name": "Cotovelada",
+      "category": "打击技和摔跤"
+    }
+  ],
+  "actionOrder": [
+    "ginga",
+    "role",
+    "negative-role",
+    "deslocamento-lateral-de-ginga",
+    "finta-de-queixada",
+    "passada-para-tras",
+    "esquiva",
+    "esquiva-lateral",
+    "cocorinha",
+    "baixa",
+    "baixa-de-frente",
+    "au",
+    "au-uma-mao",
+    "au-sem-mao",
+    "au-de-costas",
+    "au-de-costas-uma-mao",
+    "au-de-cabeca",
+    "au-de-frente",
+    "au-batido",
+    "au-batido-x2",
+    "au-trocado",
+    "bananeira",
+    "bananeira-de-cabeca",
+    "bananeira-to-bananeira-de-cabeca",
+    "bananeira-de-cabeca-to-bananeira",
+    "bananeira-queda-de-rins",
+    "bananeira-tesourado",
+    "bananeira-pulando",
+    "armada",
+    "armada-dupla",
+    "armada-pulada",
+    "meia-lua-frente",
+    "meia-lua-compasso",
+    "meia-lua-presa",
+    "meia-lua-solta",
+    "meia-lua-folha",
+    "queixada",
+    "parafuso",
+    "bencao",
+    "martelo",
+    "chapa",
+    "gancho",
+    "parafuso-para-tras",
+    "parafuseta",
+    "chapeu-de-couro",
+    "armada-meialua-armada",
+    "queixada-meialua-presa",
+    "meia-lua-de-frente-armada",
+    "meia-lua-de-frente-meia-lua-presa",
+    "parafuso-meia-lua-de-compasso",
+    "macaco",
+    "macaco-mola",
+    "macaco-de-frente",
+    "raiz",
+    "raiz-continuo",
+    "raiz-uma-perna",
+    "raiz-helicoptero",
+    "queda-de-rins",
+    "au-queda-de-rins",
+    "meia-lua-queda-de-rins",
+    "macaco-queda-de-rins",
+    "queda-de-rins-com-ponte",
+    "ponte",
+    "reversao",
+    "helicoptero",
+    "s-dobrado",
+    "corta-capim",
+    "escorpiao",
+    "piao-de-mao",
+    "salto-mortal",
+    "au-mortal",
+    "gato",
+    "rasteira",
+    "vingativa",
+    "cabecada",
+    "galopante",
+    "cotovelada"
+  ]
+}

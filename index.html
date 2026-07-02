@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#12372a">
+  <meta name="description" content="面向中文学习者的卡波耶拉知识学习与练习辅助网站">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css?v=23">
+  <title>Roda Lab</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Roda Lab 首页">
+      <span class="brand-mark">R</span>
+      <span><b>RODA LAB</b><small>CAPOEIRA STUDY</small></span>
+    </a>
+    <button id="installButton" class="ghost hidden">安装应用</button>
+  </header>
+
+  <main id="app"></main>
+
+  <nav class="bottom-nav" aria-label="主导航">
+    <a href="#home" data-route="home"><span>⌂</span>首页</a>
+    <a href="#knowledge" data-route="knowledge"><span>○</span>知识</a>
+    <a href="#actions" data-route="actions"><span>◇</span>动作</a>
+    <a href="#songs" data-route="songs"><span>♪</span>歌曲</a>
+    <a href="#rhythms" data-route="rhythms"><span>▦</span>节奏</a>
+  </nav>
+
+  <script type="module" src="./app.js?v=23"></script>
+</body>
+</html>
